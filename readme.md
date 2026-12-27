@@ -31,6 +31,7 @@ Features:
   - Indonesian
   - Estonian
   - French
+  - Filipino
 
 ## Start
 
