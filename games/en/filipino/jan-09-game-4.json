@@ -1,0 +1,327 @@
+{
+  "rounds": [
+    {
+      "answers": [
+        {
+          "ans": "Nagse-cellphone",
+          "pnt": 33
+        },
+        {
+          "ans": "Natutulog",
+          "pnt": 22
+        },
+        {
+          "ans": "Nakikinig ng music",
+          "pnt": 17
+        },
+        {
+          "ans": "Kumakain",
+          "pnt": 10
+        },
+        {
+          "ans": "Kuwentuhan",
+          "pnt": 8
+        },
+        {
+          "ans": "Bumubusina",
+          "pnt": 5
+        },
+        {
+          "ans": "Nagdadasal",
+          "pnt": 3
+        }
+      ],
+      "multiply": 1,
+      "question": "Ano ang ginagawa ng mga tao kapag naipit sa traffic?"
+    },
+    {
+      "answers": [
+        {
+          "ans": "Kumakain",
+          "pnt": 27
+        },
+        {
+          "ans": "Kuwentuhan",
+          "pnt": 22
+        },
+        {
+          "ans": "Videoke",
+          "pnt": 16
+        },
+        {
+          "ans": "Selfie",
+          "pnt": 12
+        },
+        {
+          "ans": "Movie Night",
+          "pnt": 9
+        },
+        {
+          "ans": "Basketball",
+          "pnt": 7
+        },
+        {
+          "ans": "Board Games",
+          "pnt": 4
+        }
+      ],
+      "multiply": 1,
+      "question": "What does a barkada do when they are together?"
+    },
+    {
+      "answers": [
+        {
+          "ans": "Sardinas",
+          "pnt": 22
+        },
+        {
+          "ans": "Chichirya",
+          "pnt": 20
+        },
+        {
+          "ans": "Softdrinks",
+          "pnt": 17
+        },
+        {
+          "ans": "Shampoo",
+          "pnt": 12
+        },
+        {
+          "ans": "Itlog",
+          "pnt": 10
+        },
+        {
+          "ans": "Instant Noodles",
+          "pnt": 8
+        },
+        {
+          "ans": "Suka",
+          "pnt": 5
+        }
+      ],
+      "multiply": 1,
+      "question": "Name something you can buy sa sari-sari store."
+    },
+    {
+      "answers": [
+        {
+          "ans": "Pera",
+          "pnt": 35
+        },
+        {
+          "ans": "Ballpen",
+          "pnt": 22
+        },
+        {
+          "ans": "Payong",
+          "pnt": 14
+        },
+        {
+          "ans": "Damit",
+          "pnt": 10
+        },
+        {
+          "ans": "Libro",
+          "pnt": 9
+        },
+        {
+          "ans": "Tupperware",
+          "pnt": 6
+        }
+      ],
+      "multiply": 2,
+      "question": "Ano ang hinihiram pero hindi na isinasauli?"
+    },
+    {
+      "answers": [
+        {
+          "ans": "Sumisigaw",
+          "pnt": 33
+        },
+        {
+          "ans": "Tahimik",
+          "pnt": 24
+        },
+        {
+          "ans": "Full name na ang tawag",
+          "pnt": 19
+        },
+        {
+          "ans": "Masama ang tingin",
+          "pnt": 12
+        },
+        {
+          "ans": "Nagdadabog",
+          "pnt": 8
+        }
+      ],
+      "multiply": 2,
+      "question": "Paano mo malalaman na galit na si Nanay?"
+    },
+    {
+      "answers": [
+        {
+          "ans": "Jeepney",
+          "pnt": 44
+        },
+        {
+          "ans": "Tricycle",
+          "pnt": 23
+        },
+        {
+          "ans": "Bus",
+          "pnt": 13
+        },
+        {
+          "ans": "Motorcycle",
+          "pnt": 9
+        },
+        {
+          "ans": "Train",
+          "pnt": 7
+        }
+      ],
+      "multiply": 2,
+      "question": "Magbigay ng sasakyan na pang-commute."
+    }
+  ],
+  "final_round": [
+    {
+      "answers": [
+        [
+          "Notebook",
+          31
+        ],
+        [
+          "Ballpen",
+          26
+        ],
+        [
+          "Libro",
+          17
+        ],
+        [
+          "Baon",
+          11
+        ],
+        [
+          "Payong",
+          5
+        ]
+      ],
+      "question": "Name something sa loob ng bag ng estudyante."
+    },
+    {
+      "answers": [
+        [
+          "3",
+          52
+        ],
+        [
+          "2",
+          22
+        ],
+        [
+          "4",
+          9
+        ],
+        [
+          "1",
+          8
+        ],
+        [
+          "5",
+          5
+        ]
+      ],
+      "question": "Ilang beses ka kumakain ng kanin sa isang araw?"
+    },
+    {
+      "answers": [
+        [
+          "Patintero",
+          27
+        ],
+        [
+          "Taguan",
+          22
+        ],
+        [
+          "Habulan",
+          16
+        ],
+        [
+          "Basketball",
+          13
+        ],
+        [
+          "Tumbang Preso",
+          12
+        ],
+        [
+          "Piko",
+          6
+        ]
+      ],
+      "question": "Magbigay ng larong kalye."
+    },
+    {
+      "answers": [
+        [
+          "Sinigang",
+          37
+        ],
+        [
+          "Tinola",
+          23
+        ],
+        [
+          "Nilaga",
+          16
+        ],
+        [
+          "Bulalo",
+          13
+        ],
+        [
+          "Sopas",
+          5
+        ]
+      ],
+      "question": "Magbigay ng ulam na may sabaw."
+    },
+    {
+      "answers": [
+        [
+          "Unan",
+          35
+        ],
+        [
+          "Tinapay",
+          16
+        ],
+        [
+          "Bulak",
+          14
+        ],
+        [
+          "Kama",
+          12
+        ],
+        [
+          "Stuffed Toy",
+          9
+        ],
+        [
+          "Buhok",
+          6
+        ]
+      ],
+      "question": "Name something soft."
+    }
+  ],
+  "final_round_timers": [
+    20,
+    25
+  ]
+}

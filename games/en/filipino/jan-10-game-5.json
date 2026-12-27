@@ -1,0 +1,226 @@
+{
+  "rounds": [
+    {
+      "answers": [
+        {
+          "ans": "Mag-ipon",
+          "pnt": 27
+        },
+        {
+          "ans": "Mag-exercise",
+          "pnt": 24
+        },
+        {
+          "ans": "Kumain ng gulay",
+          "pnt": 15
+        },
+        {
+          "ans": "Matulog nang maaga",
+          "pnt": 14
+        },
+        {
+          "ans": "Bawas cellphone",
+          "pnt": 11
+        },
+        {
+          "ans": "Huwag ma-late",
+          "pnt": 5
+        }
+      ],
+      "multiply": 1,
+      "question": "Name a New Year's resolution na hindi natutupad."
+    },
+    {
+      "answers": [
+        {
+          "ans": "Ayos ng buhok",
+          "pnt": 29
+        },
+        {
+          "ans": "Hanap ng puwesto",
+          "pnt": 20
+        },
+        {
+          "ans": "Lagay ng lipstick",
+          "pnt": 15
+        },
+        {
+          "ans": "Set ng timer",
+          "pnt": 12
+        },
+        {
+          "ans": "Tawag sa kulang",
+          "pnt": 11
+        },
+        {
+          "ans": "Practice ng smile",
+          "pnt": 9
+        }
+      ],
+      "multiply": 1,
+      "question": "Ano ang ginagawa ng pamilya bago mag-group picture?"
+    },
+    {
+      "answers": [
+        {
+          "ans": "Hugasin",
+          "pnt": 31
+        },
+        {
+          "ans": "Basura",
+          "pnt": 22
+        },
+        {
+          "ans": "Tirang pagkain",
+          "pnt": 18
+        },
+        {
+          "ans": "Lobo",
+          "pnt": 10
+        },
+        {
+          "ans": "Naiwang tsinelas",
+          "pnt": 7
+        },
+        {
+          "ans": "Natutulog na tito",
+          "pnt": 6
+        }
+      ],
+      "multiply": 1,
+      "question": "Ano ang makikita mo sa bahay pagkatapos ng party?"
+    },
+    {
+      "answers": [
+        {
+          "ans": "May birthday",
+          "pnt": 33
+        },
+        {
+          "ans": "Miss mo na sila",
+          "pnt": 29
+        },
+        {
+          "ans": "Pasko na",
+          "pnt": 16
+        },
+        {
+          "ans": "May good news",
+          "pnt": 10
+        },
+        {
+          "ans": "Ipapakita si baby",
+          "pnt": 7
+        }
+      ],
+      "multiply": 2,
+      "question": "Bakit ka magvi-video call sa pamilya?"
+    },
+    {
+      "answers": [
+        {
+          "ans": "Matulog",
+          "pnt": 30
+        },
+        {
+          "ans": "Magtrabaho",
+          "pnt": 21
+        },
+        {
+          "ans": "Manood ng TV",
+          "pnt": 16
+        },
+        {
+          "ans": "Maglinis",
+          "pnt": 14
+        },
+        {
+          "ans": "Magluto",
+          "pnt": 9
+        }
+      ],
+      "multiply": 2,
+      "question": "Ano ang mahirap gawin kapag may makulit na bata sa bahay?"
+    },
+    {
+      "answers": [
+        {
+          "ans": "Kumpleto ang pamilya",
+          "pnt": 36
+        },
+        {
+          "ans": "Pagkain",
+          "pnt": 27
+        },
+        {
+          "ans": "Kuwentuhan",
+          "pnt": 15
+        },
+        {
+          "ans": "Games",
+          "pnt": 10
+        },
+        {
+          "ans": "Regalo",
+          "pnt": 7
+        }
+      ],
+      "multiply": 2,
+      "question": "Bakit masaya ang family reunion?"
+    }
+  ],
+  "final_round": [
+    {
+      "answers": [
+        ["Tita", 36],
+        ["Tito", 20],
+        ["Mga bata", 19],
+        ["Lola", 9],
+        ["Pinsan", 8]
+      ],
+      "question": "Sino ang pinakamaingay sa reunion?"
+    },
+    {
+      "answers": [
+        ["Natutulog", 43],
+        ["Nagdadasal", 22],
+        ["Naliligo", 10],
+        ["Nagwi-wish", 9],
+        ["Kumakanta", 6]
+      ],
+      "question": "Ano ang ginagawa mo nang nakapikit?"
+    },
+    {
+      "answers": [
+        ["10", 24],
+        ["20", 22],
+        ["15", 16],
+        ["30", 14],
+        ["5", 11],
+        ["50", 6]
+      ],
+      "question": "Ilan ang mga pinsan mo?"
+    },
+    {
+      "answers": [
+        ["Maleta", 28],
+        ["Pinto", 22],
+        ["Lubid", 16],
+        ["Kurtina", 12],
+        ["Kariton", 9]
+      ],
+      "question": "Name something na hinihila."
+    },
+    {
+      "answers": [
+        ["Bulaklak", 33],
+        ["Pabango", 25],
+        ["Bagong luto", 14],
+        ["Sabon", 12],
+        ["Baby", 9]
+      ],
+      "question": "Name something na mabango."
+    }
+  ],
+  "final_round_timers": [20, 25]
+}

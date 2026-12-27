@@ -1,0 +1,319 @@
+{
+  "rounds": [
+    {
+      "answers": [
+        {
+          "ans": "Wallet",
+          "pnt": 24
+        },
+        {
+          "ans": "Pabango",
+          "pnt": 18
+        },
+        {
+          "ans": "Panyo",
+          "pnt": 15
+        },
+        {
+          "ans": "Lipstick",
+          "pnt": 14
+        },
+        {
+          "ans": "Hand Sanitizer",
+          "pnt": 11
+        },
+        {
+          "ans": "Candy",
+          "pnt": 8
+        },
+        {
+          "ans": "Pamaypay",
+          "pnt": 6
+        }
+      ],
+      "multiply": 1,
+      "question": "Ano ang laging nasa bag ni Tita?"
+    },
+    {
+      "answers": [
+        {
+          "ans": "Basketball",
+          "pnt": 26
+        },
+        {
+          "ans": "Videoke",
+          "pnt": 20
+        },
+        {
+          "ans": "Fishing",
+          "pnt": 14
+        },
+        {
+          "ans": "Mag-ayos ng kotse",
+          "pnt": 13
+        },
+        {
+          "ans": "Nood ng boxing",
+          "pnt": 11
+        },
+        {
+          "ans": "Magkuwento",
+          "pnt": 7
+        },
+        {
+          "ans": "Mag-alaga ng halaman",
+          "pnt": 4
+        }
+      ],
+      "multiply": 1,
+      "question": "Name a favorite hobby ng mga tito."
+    },
+    {
+      "answers": [
+        {
+          "ans": "Nagbabalot ng food",
+          "pnt": 36
+        },
+        {
+          "ans": "Nagpapaalam",
+          "pnt": 22
+        },
+        {
+          "ans": "Nagpi-picture",
+          "pnt": 15
+        },
+        {
+          "ans": "Hugas ng plato",
+          "pnt": 10
+        },
+        {
+          "ans": "Kuwentuhan pa",
+          "pnt": 8
+        },
+        {
+          "ans": "Hanap ng tsinelas",
+          "pnt": 5
+        }
+      ],
+      "multiply": 1,
+      "question": "Ano ang ginagawa ni Tita bago umuwi galing sa party?"
+    },
+    {
+      "answers": [
+        {
+          "ans": "Pagkain",
+          "pnt": 36
+        },
+        {
+          "ans": "Pera",
+          "pnt": 23
+        },
+        {
+          "ans": "Payo",
+          "pnt": 15
+        },
+        {
+          "ans": "Yakap",
+          "pnt": 12
+        },
+        {
+          "ans": "Damit",
+          "pnt": 8
+        }
+      ],
+      "multiply": 2,
+      "question": "Ano ang laging binibigay ni Lola sa mga apo?"
+    },
+    {
+      "answers": [
+        {
+          "ans": "Kaka-cellphone mo 'yan",
+          "pnt": 41
+        },
+        {
+          "ans": "Uminom ka ng tubig",
+          "pnt": 21
+        },
+        {
+          "ans": "Matulog ka na",
+          "pnt": 16
+        },
+        {
+          "ans": "Uminom ka ng gamot",
+          "pnt": 11
+        },
+        {
+          "ans": "Kumain ka muna",
+          "pnt": 7
+        }
+      ],
+      "multiply": 2,
+      "question": "Ano ang sasabihin ni Nanay kapag masakit ang ulo mo?"
+    },
+    {
+      "answers": [
+        {
+          "ans": "Panahi",
+          "pnt": 45
+        },
+        {
+          "ans": "Pera o Barya",
+          "pnt": 21
+        },
+        {
+          "ans": "Gamot",
+          "pnt": 14
+        },
+        {
+          "ans": "Alahas",
+          "pnt": 9
+        },
+        {
+          "ans": "Pako at Baterya",
+          "pnt": 7
+        }
+      ],
+      "multiply": 2,
+      "question": "Ano ang laman ng lata ng cookies sa bahay ni Lola?"
+    }
+  ],
+  "final_round": [
+    {
+      "answers": [
+        [
+          "30",
+          32
+        ],
+        [
+          "40",
+          24
+        ],
+        [
+          "35",
+          15
+        ],
+        [
+          "25",
+          12
+        ],
+        [
+          "50",
+          8
+        ]
+      ],
+      "question": "Anong edad puwede nang tawaging tito o tita ng barkada?"
+    },
+    {
+      "answers": [
+        [
+          "Red",
+          28
+        ],
+        [
+          "White",
+          25
+        ],
+        [
+          "Blue",
+          17
+        ],
+        [
+          "Black",
+          12
+        ],
+        [
+          "Yellow",
+          8
+        ],
+        [
+          "Green",
+          6
+        ]
+      ],
+      "question": "Anong kulay ang bagay sa family reunion shirt?"
+    },
+    {
+      "answers": [
+        [
+          "Kaldero",
+          24
+        ],
+        [
+          "Kawali",
+          22
+        ],
+        [
+          "Sandok",
+          17
+        ],
+        [
+          "Kutsilyo",
+          15
+        ],
+        [
+          "Plato",
+          9
+        ],
+        [
+          "Baso",
+          6
+        ]
+      ],
+      "question": "Name something sa kusina."
+    },
+    {
+      "answers": [
+        [
+          "Barbecue",
+          38
+        ],
+        [
+          "Sarili",
+          27
+        ],
+        [
+          "Baby",
+          14
+        ],
+        [
+          "Mainit na kape",
+          9
+        ]
+      ],
+      "question": "Ano ang pinapaypayan?"
+    },
+    {
+      "answers": [
+        [
+          "Tatay",
+          37
+        ],
+        [
+          "Tubero",
+          18
+        ],
+        [
+          "Kuya",
+          14
+        ],
+        [
+          "Karpintero",
+          12
+        ],
+        [
+          "Electrician",
+          9
+        ],
+        [
+          "Kapitbahay",
+          5
+        ]
+      ],
+      "question": "Sino ang tinatawag mo kapag may sira sa bahay?"
+    }
+  ],
+  "final_round_timers": [
+    20,
+    25
+  ]
+}

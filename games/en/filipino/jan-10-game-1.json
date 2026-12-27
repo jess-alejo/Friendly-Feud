@@ -1,0 +1,315 @@
+{
+  "rounds": [
+    {
+      "answers": [
+        {
+          "ans": "Quiet!",
+          "pnt": 28
+        },
+        {
+          "ans": "Good morning, class!",
+          "pnt": 22
+        },
+        {
+          "ans": "Get 1/4 sheet of paper",
+          "pnt": 17
+        },
+        {
+          "ans": "Pass your papers",
+          "pnt": 13
+        },
+        {
+          "ans": "Very good!",
+          "pnt": 9
+        },
+        {
+          "ans": "Sit down",
+          "pnt": 7
+        }
+      ],
+      "multiply": 1,
+      "question": "Ano ang laging sinasabi ng teacher?"
+    },
+    {
+      "answers": [
+        {
+          "ans": "Dubai",
+          "pnt": 25
+        },
+        {
+          "ans": "Saudi Arabia",
+          "pnt": 21
+        },
+        {
+          "ans": "Hong Kong",
+          "pnt": 16
+        },
+        {
+          "ans": "Singapore",
+          "pnt": 12
+        },
+        {
+          "ans": "Canada",
+          "pnt": 9
+        },
+        {
+          "ans": "Japan",
+          "pnt": 8
+        },
+        {
+          "ans": "USA",
+          "pnt": 7
+        }
+      ],
+      "multiply": 1,
+      "question": "Name a place abroad na maraming Pinoy."
+    },
+    {
+      "answers": [
+        {
+          "ans": "Hotdog",
+          "pnt": 21
+        },
+        {
+          "ans": "Sandwich",
+          "pnt": 20
+        },
+        {
+          "ans": "Biscuit",
+          "pnt": 17
+        },
+        {
+          "ans": "Kanin at itlog",
+          "pnt": 13
+        },
+        {
+          "ans": "Juice",
+          "pnt": 11
+        },
+        {
+          "ans": "Chicken Nuggets",
+          "pnt": 8
+        },
+        {
+          "ans": "Prutas",
+          "pnt": 5
+        }
+      ],
+      "multiply": 1,
+      "question": "Name a favorite baon sa school."
+    },
+    {
+      "answers": [
+        {
+          "ans": "Nanay",
+          "pnt": 38
+        },
+        {
+          "ans": "Tatay",
+          "pnt": 22
+        },
+        {
+          "ans": "Lola",
+          "pnt": 14
+        },
+        {
+          "ans": "Teacher",
+          "pnt": 11
+        },
+        {
+          "ans": "Photographer",
+          "pnt": 7
+        }
+      ],
+      "multiply": 2,
+      "question": "Sino ang laging present sa graduation?"
+    },
+    {
+      "answers": [
+        {
+          "ans": "Puro ka laro",
+          "pnt": 37
+        },
+        {
+          "ans": "Mag-aral ka",
+          "pnt": 25
+        },
+        {
+          "ans": "Bawi next time",
+          "pnt": 16
+        },
+        {
+          "ans": "Bawas ang baon mo",
+          "pnt": 11
+        },
+        {
+          "ans": "Ano ito?",
+          "pnt": 7
+        }
+      ],
+      "multiply": 2,
+      "question": "Ano ang sinasabi ng magulang kapag mababa ang grade?"
+    },
+    {
+      "answers": [
+        {
+          "ans": "Kakain",
+          "pnt": 35
+        },
+        {
+          "ans": "Matutulog",
+          "pnt": 24
+        },
+        {
+          "ans": "Magbubukas ng box",
+          "pnt": 19
+        },
+        {
+          "ans": "Maliligo",
+          "pnt": 10
+        },
+        {
+          "ans": "Makikipagkuwentuhan",
+          "pnt": 7
+        }
+      ],
+      "multiply": 2,
+      "question": "Ano ang unang gagawin ng balikbayan pagdating sa bahay?"
+    }
+  ],
+  "final_round": [
+    {
+      "answers": [
+        [
+          "J",
+          30
+        ],
+        [
+          "B",
+          22
+        ],
+        [
+          "A",
+          14
+        ],
+        [
+          "M",
+          12
+        ],
+        [
+          "K",
+          8
+        ],
+        [
+          "R",
+          6
+        ]
+      ],
+      "question": "Name a letter na simula ng maraming palayaw ng Pinoy."
+    },
+    {
+      "answers": [
+        [
+          "Libro",
+          28
+        ],
+        [
+          "Pera",
+          19
+        ],
+        [
+          "Eroplano",
+          16
+        ],
+        [
+          "Tissue",
+          14
+        ],
+        [
+          "Saranggola",
+          9
+        ]
+      ],
+      "question": "Name something made of paper."
+    },
+    {
+      "answers": [
+        [
+          "100 pesos",
+          40
+        ],
+        [
+          "50 pesos",
+          24
+        ],
+        [
+          "150 pesos",
+          14
+        ],
+        [
+          "200 pesos",
+          11
+        ],
+        [
+          "20 pesos",
+          5
+        ]
+      ],
+      "question": "Magkano ang baon ng high school student sa isang araw?"
+    },
+    {
+      "answers": [
+        [
+          "Palaka",
+          40
+        ],
+        [
+          "Kangaroo",
+          25
+        ],
+        [
+          "Rabbit",
+          13
+        ],
+        [
+          "Tipaklong",
+          9
+        ],
+        [
+          "Unggoy",
+          5
+        ]
+      ],
+      "question": "Magbigay ng hayop na magaling tumalon."
+    },
+    {
+      "answers": [
+        [
+          "Tubig",
+          26
+        ],
+        [
+          "Salabat",
+          21
+        ],
+        [
+          "Gamot",
+          20
+        ],
+        [
+          "Calamansi Juice",
+          17
+        ],
+        [
+          "Tea",
+          8
+        ]
+      ],
+      "question": "Ano ang iniinom mo kapag may ubo o sipon?"
+    }
+  ],
+  "final_round_timers": [
+    20,
+    25
+  ]
+}
