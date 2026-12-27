@@ -36,7 +36,7 @@
         }
       ],
       "multiply": 1,
-      "question": "Ano ang laman ng balikbayan box?"
+      "question": "Ano ang kadalasang laman ng balikbayan box?"
     },
     {
       "answers": [
@@ -188,144 +188,57 @@
   "final_round": [
     {
       "answers": [
-        [
-          "Mangga",
-          42
-        ],
-        [
-          "Avocado",
-          27
-        ],
-        [
-          "Santol",
-          12
-        ],
-        [
-          "Lychee",
-          7
-        ],
-        [
-          "Peach",
-          5
-        ]
+        ["Mangga", 42],
+        ["Avocado", 27],
+        ["Santol", 12],
+        ["Lychee", 7],
+        ["Peach", 5]
       ],
-      "question": "Magbigay ng prutas na may malaking buto."
+      "question": "Prutas na may malaking buto."
     },
     {
       "answers": [
-        [
-          "4",
-          22
-        ],
-        [
-          "3",
-          20
-        ],
-        [
-          "8",
-          17
-        ],
-        [
-          "5",
-          14
-        ],
-        [
-          "10",
-          11
-        ],
-        [
-          "6",
-          8
-        ]
+        ["4", 22],
+        ["3", 20],
+        ["8", 17],
+        ["5", 14],
+        ["10", 11],
+        ["6", 8]
       ],
       "question": "Ilang oras ang biyahe papunta sa probinsya?"
     },
     {
       "answers": [
-        [
-          "Susi",
-          30
-        ],
-        [
-          "Remote",
-          26
-        ],
-        [
-          "Ballpen",
-          14
-        ],
-        [
-          "Suklay",
-          11
-        ],
-        [
-          "Tsinelas",
-          8
-        ],
-        [
-          "Gunting",
-          6
-        ]
+        ["Susi", 30],
+        ["Remote", 26],
+        ["Ballpen", 14],
+        ["Suklay", 11],
+        ["Tsinelas", 8],
+        ["Gunting", 6]
       ],
-      "question": "Name something na laging nawawala sa bahay."
+      "question": "Bagay na laging nawawala sa bahay."
     },
     {
       "answers": [
-        [
-          "Math",
-          52
-        ],
-        [
-          "Science",
-          17
-        ],
-        [
-          "English",
-          12
-        ],
-        [
-          "Filipino",
-          8
-        ],
-        [
-          "History",
-          6
-        ]
+        ["Math", 52],
+        ["Science", 17],
+        ["English", 12],
+        ["Filipino", 8],
+        ["History", 6]
       ],
-      "question": "Name the hardest subject in school."
+      "question": "Pinakamahirap na subject sa school."
     },
     {
       "answers": [
-        [
-          "Kalabaw",
-          36
-        ],
-        [
-          "Manok",
-          22
-        ],
-        [
-          "Baka",
-          14
-        ],
-        [
-          "Kambing",
-          11
-        ],
-        [
-          "Baboy",
-          10
-        ],
-        [
-          "Pato",
-          3
-        ]
+        ["Kalabaw", 36],
+        ["Manok", 22],
+        ["Baka", 14],
+        ["Kambing", 11],
+        ["Baboy", 10],
+        ["Pato", 3]
       ],
-      "question": "Magbigay ng hayop na makikita sa bukid."
+      "question": "Hayop na makikita sa bukid."
     }
   ],
-  "final_round_timers": [
-    20,
-    25
-  ]
+  "final_round_timers": [25, 30]
 }

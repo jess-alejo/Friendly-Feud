@@ -122,7 +122,7 @@
         }
       ],
       "multiply": 2,
-      "question": "Name a gift na laging lumalabas sa exchange gift."
+      "question": "Regalo na laging lumalabas sa exchange gift."
     },
     {
       "answers": [
@@ -184,140 +184,56 @@
   "final_round": [
     {
       "answers": [
-        [
-          "September",
-          62
-        ],
-        [
-          "December",
-          14
-        ],
-        [
-          "November",
-          11
-        ],
-        [
-          "October",
-          8
-        ],
-        [
-          "August",
-          3
-        ]
+        ["September", 62],
+        ["December", 14],
+        ["November", 11],
+        ["October", 8],
+        ["August", 3]
       ],
       "question": "Anong buwan nagsisimula ang Christmas songs?"
     },
     {
       "answers": [
-        [
-          "Bibingka",
-          41
-        ],
-        [
-          "Puto Bumbong",
-          38
-        ],
-        [
-          "Salabat",
-          8
-        ],
-        [
-          "Tsokolate",
-          6
-        ],
-        [
-          "Suman",
-          3
-        ]
+        ["Bibingka", 41],
+        ["Puto Bumbong", 38],
+        ["Salabat", 8],
+        ["Tsokolate", 6],
+        ["Suman", 3]
       ],
       "question": "Ano ang binibili sa labas ng simbahan pagkatapos ng Simbang Gabi?"
     },
     {
       "answers": [
-        [
-          "5",
-          28
-        ],
-        [
-          "3",
-          20
-        ],
-        [
-          "10",
-          15
-        ],
-        [
-          "7",
-          13
-        ],
-        [
-          "12",
-          10
-        ],
-        [
-          "4",
-          7
-        ]
+        ["5", 28],
+        ["3", 20],
+        ["10", 15],
+        ["7", 13],
+        ["12", 10],
+        ["4", 7]
       ],
       "question": "Ilang putahe ang dapat sa Noche Buena?"
     },
     {
       "answers": [
-        [
-          "Bumbilya",
-          30
-        ],
-        [
-          "Flashlight",
-          20
-        ],
-        [
-          "Parol",
-          15
-        ],
-        [
-          "Cellphone",
-          12
-        ],
-        [
-          "Kandila",
-          10
-        ],
-        [
-          "Bituin",
-          6
-        ]
+        ["Bumbilya", 30],
+        ["Flashlight", 20],
+        ["Parol", 15],
+        ["Cellphone", 12],
+        ["Kandila", 10],
+        ["Bituin", 6]
       ],
       "question": "Name something na umiilaw."
     },
     {
       "answers": [
-        [
-          "Series",
-          30
-        ],
-        [
-          "Games",
-          22
-        ],
-        [
-          "Homework",
-          18
-        ],
-        [
-          "Trabaho",
-          13
-        ],
-        [
-          "Party",
-          8
-        ]
+        ["Series", 30],
+        ["Games", 22],
+        ["Homework", 18],
+        ["Trabaho", 13],
+        ["Party", 8]
       ],
       "question": "Bakit ka nagpupuyat?"
     }
   ],
-  "final_round_timers": [
-    20,
-    25
-  ]
+  "final_round_timers": [25, 30]
 }

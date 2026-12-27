@@ -49,7 +49,7 @@
           "pnt": 14
         },
         {
-          "ans": "Mag-ayos ng kotse",
+          "ans": "Mag-ayos ng sasakyan",
           "pnt": 13
         },
         {
@@ -169,7 +169,7 @@
           "pnt": 9
         },
         {
-          "ans": "Pako at Baterya",
+          "ans": "Pako / Turnilyo",
           "pnt": 7
         }
       ],
@@ -180,140 +180,58 @@
   "final_round": [
     {
       "answers": [
-        [
-          "30",
-          32
-        ],
-        [
-          "40",
-          24
-        ],
-        [
-          "35",
-          15
-        ],
-        [
-          "25",
-          12
-        ],
-        [
-          "50",
-          8
-        ]
+        ["Cheese", 29],
+        ["Peanut Butter", 24],
+        ["Itlog", 16],
+        ["Hotdog", 12],
+        ["Tuna", 9],
+        ["Ham", 5]
       ],
-      "question": "Anong edad puwede nang tawaging tito o tita ng barkada?"
+      "question": "Ano ang masarap ipalaman sa tinapay?"
     },
     {
       "answers": [
-        [
-          "Red",
-          28
-        ],
-        [
-          "White",
-          25
-        ],
-        [
-          "Blue",
-          17
-        ],
-        [
-          "Black",
-          12
-        ],
-        [
-          "Yellow",
-          8
-        ],
-        [
-          "Green",
-          6
-        ]
+        ["Red", 28],
+        ["White", 25],
+        ["Blue", 17],
+        ["Black", 12],
+        ["Yellow", 8],
+        ["Green", 6]
       ],
       "question": "Anong kulay ang bagay sa family reunion shirt?"
     },
     {
       "answers": [
-        [
-          "Kaldero",
-          24
-        ],
-        [
-          "Kawali",
-          22
-        ],
-        [
-          "Sandok",
-          17
-        ],
-        [
-          "Kutsilyo",
-          15
-        ],
-        [
-          "Plato",
-          9
-        ],
-        [
-          "Baso",
-          6
-        ]
+        ["Kaldero", 24],
+        ["Kawali", 22],
+        ["Sandok", 17],
+        ["Kutsilyo", 15],
+        ["Plato", 9],
+        ["Baso", 6]
       ],
-      "question": "Name something sa kusina."
+      "question": "Bagay na makikita sa kusina."
     },
     {
       "answers": [
-        [
-          "Barbecue",
-          38
-        ],
-        [
-          "Sarili",
-          27
-        ],
-        [
-          "Baby",
-          14
-        ],
-        [
-          "Mainit na kape",
-          9
-        ]
+        ["Barbecue", 38],
+        ["Sarili", 27],
+        ["Baby", 14],
+        ["Mainit na kape", 9],
+        ["Pagkain", 7]
       ],
-      "question": "Ano ang pinapaypayan?"
+      "question": "Kadalasang pinapaypayan."
     },
     {
       "answers": [
-        [
-          "Tatay",
-          37
-        ],
-        [
-          "Tubero",
-          18
-        ],
-        [
-          "Kuya",
-          14
-        ],
-        [
-          "Karpintero",
-          12
-        ],
-        [
-          "Electrician",
-          9
-        ],
-        [
-          "Kapitbahay",
-          5
-        ]
+        ["Tatay", 37],
+        ["Tubero", 18],
+        ["Kuya", 14],
+        ["Karpintero", 12],
+        ["Electrician", 9],
+        ["Kapitbahay", 5]
       ],
       "question": "Sino ang tinatawag mo kapag may sira sa bahay?"
     }
   ],
-  "final_round_timers": [
-    20,
-    25
-  ]
+  "final_round_timers": [25, 30]
 }
