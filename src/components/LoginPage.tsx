@@ -48,13 +48,16 @@ export default function LoginPage({
   };
 
   return (
-    <div className={`flex min-h-screen w-full flex-col space-y-10 bg-background p-5`}>
+    <div className="flex w-full grow flex-col gap-[clamp(0.75rem,3vh,2.5rem)] bg-background p-5">
       <div className="flex w-full flex-col items-center justify-between gap-2 sm:flex-row">
         <LanguageSwitcher />
         <ThemeSwitcher game={game} setGame={setGame} send={() => {}} />
         <HelpButton doc="/help" textSize="text-lg" padding=" px-5 py-2 " />
       </div>
-      <TitleLogo insert="" />
+      {/* The logo is half as tall as it is wide, so a width in vh limits its height. pt-16 undoes its top margin. */}
+      <div className="mx-auto w-full max-w-[55vh] pt-16">
+        <TitleLogo insert="" />
+      </div>
       <div className="flex flex-col">
         <div className="text-1xl flex flex-row justify-between px-2">
           <p className="uppercase text-foreground">{t("room code")}</p>

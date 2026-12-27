@@ -338,7 +338,7 @@ export default function GamePage() {
     } else if (game.is_final_round) {
       gameSession = game.settings.final_round_teams ? (
         // Team vs team: show both teams' scores beside the board and scale it all to fit the screen.
-        <div className="h-screen w-screen p-[2vw]">
+        <div className="h-screen w-full p-[2vw]">
           <ScaleToFit contain className="flex h-full w-full items-center justify-center">
             <div className="grid items-center gap-6" style={{ gridTemplateColumns: "192px 1060px 192px" }}>
               <FinalRoundTeamScore game={game} player={0} />
@@ -348,10 +348,12 @@ export default function GamePage() {
           </ScaleToFit>
         </div>
       ) : (
-        <div className="flex w-full justify-center">
-          <div className="flex w-11/12 flex-col space-y-6 py-20 sm:w-11/12 sm:px-8 md:w-4/6 lg:w-5/6">
-            <FinalPage game={game} timer={timer} />
-          </div>
+        <div className="h-screen w-full p-[2vw]">
+          <ScaleToFit contain className="flex h-full w-full items-center justify-center">
+            <div className="w-[1060px]">
+              <FinalPage game={game} timer={timer} />
+            </div>
+          </ScaleToFit>
         </div>
       );
     } else {
@@ -361,7 +363,7 @@ export default function GamePage() {
         gameSession = <div>Error: Invalid round data</div>;
       } else {
         gameSession = (
-          <div className="h-screen w-screen p-[2vw]">
+          <div className="h-screen w-full p-[2vw]">
             <ScaleToFit contain className="flex h-full w-full items-center justify-center">
               <div className="flex flex-col items-center gap-3">
                 <Round game={game} />
@@ -380,7 +382,7 @@ export default function GamePage() {
     return (
       <>
         {!isHost ? (
-          <div className="absolute flex w-screen flex-col items-end">
+          <div className="absolute right-0 z-10">
             <button
               className="m-1 rounded-lg bg-secondary-500 p-2 font-bold uppercase shadow-md hover:bg-secondary-200"
               id="quitButton"
