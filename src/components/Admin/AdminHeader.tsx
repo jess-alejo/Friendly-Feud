@@ -11,21 +11,21 @@ interface AdminHeaderProps {
 }
 
 const linkButtonClass =
-  "inline-flex items-center gap-2 rounded-xl border-2 px-4 py-2.5 font-semibold shadow-sm transition-colors";
+  "inline-flex items-center gap-2 rounded-xl border-2 px-3 py-1 font-semibold shadow-sm transition-colors";
 
 export default function AdminHeader({ room, setupOpen, onToggleSetup, quitGame }: AdminHeaderProps) {
   const { t } = useTranslation();
 
   return (
-    <header className="flex flex-col items-center justify-between gap-4 rounded-2xl border-2 border-secondary-500 bg-secondary-200 p-4 shadow-sm xl:flex-row">
-      <div className="flex flex-row items-center gap-4">
-        <div className="flex flex-col items-center rounded-xl bg-primary-700 px-5 py-2 text-white shadow">
+    <header className="flex flex-col items-center justify-between gap-2 rounded-2xl border-2 border-secondary-500 bg-secondary-200 px-2 py-1 shadow-sm lg:flex-row">
+      <div className="flex flex-row items-center gap-3">
+        <div className="flex flex-row items-center gap-2 rounded-xl bg-primary-700 px-3 py-1 text-white shadow">
           <span className="text-xs font-semibold uppercase tracking-widest opacity-80">{t("Room Code")}</span>
-          <span id="roomCodeText" className="text-5xl font-black uppercase leading-none tracking-wider">
+          <span id="roomCodeText" className="text-2xl font-black uppercase leading-none tracking-wider">
             {room}
           </span>
         </div>
-        <p className="max-w-56 text-sm text-foreground opacity-80">
+        <p className="text-sm text-foreground opacity-80 lg:hidden xl:block">
           {t("Players join from their phone with this code.")}
         </p>
       </div>

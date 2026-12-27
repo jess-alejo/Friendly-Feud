@@ -19,7 +19,7 @@ export default function HideGameQuestions({ game, setGame, send }: HideGameQuest
       type="button"
       aria-pressed={!hidden}
       title={hidden ? t("The question is hidden on the TV") : t("The question is showing on the TV")}
-      className={`inline-flex shrink-0 items-center gap-2 rounded-xl border-2 px-3 py-2 text-sm font-semibold ${
+      className={`inline-flex shrink-0 items-center gap-2 rounded-xl border-2 px-3 py-1.5 text-base font-semibold ${
         hidden
           ? "border-secondary-700 bg-secondary-200 text-foreground hover:bg-secondary-500"
           : "border-success-900 bg-success-200 text-foreground hover:bg-success-300"

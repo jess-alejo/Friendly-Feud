@@ -22,7 +22,7 @@ export default function TitleStage({ game, room, hostPassword }: TitleStageProps
   const { t } = useTranslation();
 
   return (
-    <div className="grid gap-4 lg:grid-cols-[minmax(0,2fr)_minmax(0,1fr)]">
+    <div className="grid gap-2 lg:grid-cols-[minmax(0,2fr)_minmax(0,1fr)]">
       {/* PREVIEW OF THE TITLE SCREEN */}
       <div className="flex aspect-video flex-col items-center justify-center gap-4 overflow-hidden rounded-2xl border-4 border-black bg-gradient-to-t from-primary-900 via-primary-200 to-primary-900 p-4">
         {game.settings.logo_url ? (
@@ -69,7 +69,7 @@ export default function TitleStage({ game, room, hostPassword }: TitleStageProps
       </div>
 
       {/* GETTING STARTED STEPS */}
-      <div className="flex flex-col gap-3 rounded-2xl bg-secondary-300 p-4 text-foreground">
+      <div className="flex flex-col gap-2 rounded-2xl bg-secondary-300 p-3 text-foreground">
         <h3 className="text-lg font-bold">{t("Getting started")}</h3>
         <ol className="flex flex-col gap-3">
           <li className="flex flex-row gap-3">
@@ -86,13 +86,13 @@ export default function TitleStage({ game, room, hostPassword }: TitleStageProps
           </li>
         </ol>
         <p className="text-sm opacity-70">{t("Change team names, the title, and the theme in Game Setup.")}</p>
-        <div className="flex flex-col gap-2 border-t-2 border-secondary-500 pt-3">
-          <h4 className="flex flex-row items-center gap-2 font-bold">
-            <Tablet size={18} className="shrink-0 text-primary-700" />
+        <details className="border-t-2 border-secondary-500 pt-2">
+          <summary className="cursor-pointer pb-2 font-bold">
+            <Tablet size={18} className="mr-2 inline text-primary-700" />
             {t("Optional: use a tablet as the buzzer")}
-          </h4>
+          </summary>
           <HostBuzzerHelp room={room} hostPassword={hostPassword} />
-        </div>
+        </details>
       </div>
     </div>
   );

@@ -1,9 +1,7 @@
 import ControlButton from "@/components/Admin/ControlButton";
 import FinalRoundButtonControls from "@/components/Admin/GameDisplay/FinalRoundButtonControls";
-import MultiplierControl from "@/components/Admin/MultiplierControl";
 import { AdminControls } from "@/components/Admin/types";
-import { anyFinalRoundPointsGiven, getFinalRoundMultiplier } from "@/lib/utils";
-import { ArrowLeft, ArrowRight, Eye, EyeOff, Pause, Play, RotateCcw, Timer } from "lucide-react";
+import { ArrowLeft, ArrowRight, Pause, Play, RotateCcw, Timer } from "lucide-react";
 import { useTranslation } from "react-i18next";
 
 interface FinalRoundStageProps extends AdminControls {
@@ -31,27 +29,12 @@ export default function FinalRoundStage({
   const activeTimer = game.final_round_timers[timerIndex];
 
   return (
-    <div className="flex flex-col gap-4">
-      <div className="flex flex-col gap-4 rounded-2xl bg-secondary-300 p-4 lg:flex-row lg:items-center lg:justify-between">
-        <div className="flex flex-col gap-2">
-          <div className="flex flex-row flex-wrap items-center gap-3">
-            <h2 id="finalRoundNumberText" className="text-3xl font-bold text-foreground">
-              {finalTitle} {t("number", { count: game.is_final_second ? 2 : 1 })}
-            </h2>
-            {game.settings.final_round_teams && (
-              <MultiplierControl
-                inputId="finalRoundMultiplierInput"
-                value={getFinalRoundMultiplier(game)}
-                // Changing it after points were given would make the totals differ from the team scores.
-                disabled={anyFinalRoundPointsGiven(game)}
-                onChange={(value) =>
-                  updateGame((g) => {
-                    g.final_round_multiply = value;
-                  })
-                }
-              />
-            )}
-          </div>
+    <div className="flex flex-col gap-1.5">
+      <div className="flex flex-col gap-2 rounded-2xl bg-secondary-300 px-3 py-0.5 lg:flex-row lg:items-center lg:justify-between">
+        <div className="flex flex-row flex-wrap items-center gap-3">
+          <h2 id="finalRoundNumberText" className="text-xl font-bold text-foreground">
+            {finalTitle} {t("number", { count: game.is_final_second ? 2 : 1 })}
+          </h2>
           <div className="flex flex-row flex-wrap gap-2">
             {!game.is_final_second ? (
               <ControlButton
@@ -71,49 +54,21 @@ export default function FinalRoundStage({
                 <ArrowRight size={18} />
               </ControlButton>
             ) : (
-              <>
-                <ControlButton
-                  id="backToRound1FinalButton"
-                  icon={<ArrowLeft size={18} />}
-                  disabled={timerStarted}
-                  onClick={() => {
-                    updateGame((g) => {
-                      g.is_final_round = true;
-                      g.hide_first_round = false;
-                      g.is_final_second = false;
-                    });
-                    send({ action: "set_timer", data: game.final_round_timers[0] });
-                  }}
-                >
-                  {t("Back To")} {finalTitle} {t("number", { count: 1 })}
-                </ControlButton>
-                {game.hide_first_round ? (
-                  <ControlButton
-                    id="revealFirstRoundFinalButton"
-                    variant="primary"
-                    icon={<Eye size={18} />}
-                    onClick={() =>
-                      updateGame((g) => {
-                        g.hide_first_round = false;
-                      })
-                    }
-                  >
-                    {t("Reveal First Round Answers")}
-                  </ControlButton>
-                ) : (
-                  <ControlButton
-                    id="hideFirstRoundAnswersButton"
-                    icon={<EyeOff size={18} />}
-                    onClick={() =>
-                      updateGame((g) => {
-                        g.hide_first_round = true;
-                      })
-                    }
-                  >
-                    {t("Hide First Round Answers")}
-                  </ControlButton>
-                )}
-              </>
+              <ControlButton
+                id="backToRound1FinalButton"
+                icon={<ArrowLeft size={18} />}
+                disabled={timerStarted}
+                onClick={() => {
+                  updateGame((g) => {
+                    g.is_final_round = true;
+                    g.hide_first_round = false;
+                    g.is_final_second = false;
+                  });
+                  send({ action: "set_timer", data: game.final_round_timers[0] });
+                }}
+              >
+                {t("Back To")} {finalTitle} {t("number", { count: 1 })}
+              </ControlButton>
             )}
           </div>
         </div>
@@ -121,17 +76,17 @@ export default function FinalRoundStage({
         {/* TIMER */}
         <div className="flex flex-row items-center gap-3">
           <div
-            className={`flex size-20 shrink-0 flex-col items-center justify-center rounded-full border-4 text-white ${
+            className={`flex size-12 shrink-0 flex-col items-center justify-center rounded-full border-4 text-white ${
               timerStarted ? "border-warning-500 bg-primary-900" : "border-black bg-primary-700"
             }`}
             aria-live="polite"
           >
-            <Timer size={14} className="opacity-80" />
-            <span id="adminTimerValue" className="text-3xl font-bold leading-none">
+            <Timer size={12} className="opacity-80" />
+            <span id="adminTimerValue" className="text-2xl font-bold leading-none">
               {t("number", { count: timerValue })}
             </span>
           </div>
-          <div className="flex flex-col gap-2">
+          <div className="flex flex-row gap-2">
             {!timerStarted ? (
               <ControlButton
                 id="startTimerButton"
@@ -161,8 +116,7 @@ export default function FinalRoundStage({
             )}
             <ControlButton
               id="resetTimerButton"
-              size="sm"
-              icon={<RotateCcw size={16} />}
+              icon={<RotateCcw size={18} />}
               disabled={timerStarted}
               onClick={() => {
                 send({ action: "set_timer", data: activeTimer });
@@ -175,7 +129,7 @@ export default function FinalRoundStage({
         </div>
       </div>
 
-      <p className="text-sm text-foreground opacity-70">
+      <p className="hidden text-sm text-foreground opacity-70 [@media(min-height:850px)]:block">
         {t("For each answer: type what the player said, reveal it, pick the matching answer, then award points.")}
       </p>
       <FinalRoundButtonControls game={game} setGame={setGame} send={send} />

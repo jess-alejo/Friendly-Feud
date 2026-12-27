@@ -1,10 +1,11 @@
+import FinalRoundPointTotals from "@/components/Admin/GameDisplay/FinalRoundPointTotals";
 import TitleMusic from "@/components/Admin/GameDisplay/TitleMusic";
 import Panel from "@/components/Admin/Panel";
 import Players from "@/components/Admin/Players";
 import BuzzerTable from "@/components/BuzzerTable";
 import { Game, WSEvent } from "@/types/game";
 import { BellRing, Music, Users } from "lucide-react";
-import { Dispatch, RefObject, SetStateAction } from "react";
+import { Dispatch, RefObject, SetStateAction, useState } from "react";
 import { useTranslation } from "react-i18next";
 
 interface SidebarProps {
@@ -30,9 +31,21 @@ export default function Sidebar({
   const hasBuzzes = game.buzzed.length > 0;
   const playerCount = Object.values(game.registeredPlayers ?? {}).filter((player) => player.team !== null).length;
 
+  const onFinal = !game.title && game.is_final_round;
+  const [buzzersOpen, setBuzzersOpen] = useState(false);
+  // Until the host picks, show the players when there are any. The final round needs the space.
+  const [playersPicked, setPlayersPicked] = useState<boolean | null>(null);
+  const playersOpen = playersPicked ?? (playerCount > 0 && !onFinal);
+
   return (
-    <aside className="grid gap-4 md:grid-cols-2 xl:grid-cols-1">
+    <aside className="grid gap-2 md:grid-cols-2 xl:grid-cols-1">
+      {onFinal && <FinalRoundPointTotals game={game} setGame={setGame} send={send} />}
+
       <Panel
+        compact
+        // A buzz always opens the panel, so that the host cannot miss it.
+        open={hasBuzzes || buzzersOpen}
+        onToggle={hasBuzzes ? undefined : () => setBuzzersOpen((open) => !open)}
         title={<span className="capitalize">{t("Buzzer Order")}</span>}
         icon={<BellRing size={20} className={hasBuzzes ? "text-warning-500" : ""} />}
         className={hasBuzzes ? "border-warning-500" : ""}
@@ -41,7 +54,7 @@ export default function Sidebar({
             <button
               id="clearBuzzersButton"
               type="button"
-              className="rounded-lg border-2 border-failure-900 bg-failure-200 px-3 py-1 text-sm font-semibold text-foreground hover:bg-failure-500"
+              className="rounded-lg border-2 border-failure-900 bg-failure-200 px-2 py-1 text-xs font-semibold text-foreground hover:bg-failure-500"
               onClick={() => send({ action: "clearbuzzers" })}
             >
               {t("Clear Buzzers")}
@@ -51,7 +64,7 @@ export default function Sidebar({
               id="clearBuzzersButtonDisabled"
               type="button"
               disabled
-              className="cursor-not-allowed rounded-lg border-2 border-secondary-700 bg-secondary-300 px-3 py-1 text-sm font-semibold text-foreground opacity-50"
+              className="cursor-not-allowed rounded-lg border-2 border-secondary-700 bg-secondary-300 px-2 py-1 text-xs font-semibold text-foreground opacity-50"
             >
               {t("Clear Buzzers")}
             </button>
@@ -59,7 +72,7 @@ export default function Sidebar({
         }
       >
         {hasBuzzes ? (
-          <div className="max-h-48 overflow-y-auto text-sm">
+          <div className="max-h-28 overflow-y-auto text-sm">
             <BuzzerTable game={game} />
           </div>
         ) : (
@@ -69,15 +82,18 @@ export default function Sidebar({
       </Panel>
 
       <Panel
+        compact
+        open={playersOpen}
+        onToggle={() => setPlayersPicked(!playersOpen)}
         title={<span className="capitalize">{`${t("players")} (${t("number", { count: playerCount })})`}</span>}
         icon={<Users size={20} />}
       >
-        <div className="max-h-80 overflow-y-auto">
+        <div className="max-h-36 overflow-y-auto">
           <Players game={game} setGame={setGame} ws={ws} room={room} />
         </div>
       </Panel>
 
-      <Panel title={t("Title Music")} icon={<Music size={20} />}>
+      <Panel compact title={t("Title Music")} icon={<Music size={20} />}>
         <TitleMusic
           send={send}
           room={room}

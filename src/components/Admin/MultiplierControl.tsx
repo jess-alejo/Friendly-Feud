@@ -47,7 +47,7 @@ export default function MultiplierControl({ inputId, value, onChange, disabled =
   }
 
   return (
-    <div className="flex flex-row items-center gap-2 rounded-xl border-2 border-secondary-700 bg-secondary-300 p-1.5">
+    <div className="flex flex-row items-center gap-2 rounded-xl border-2 border-secondary-700 bg-secondary-300 px-1.5">
       <label id={inputId.replace(/Input$/, "Text")} htmlFor={inputId} className="px-1 font-semibold text-foreground">
         {t("Points multiplier")}
       </label>

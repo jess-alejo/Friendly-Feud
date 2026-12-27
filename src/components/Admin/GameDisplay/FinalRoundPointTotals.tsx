@@ -1,6 +1,8 @@
 import ControlButton from "@/components/Admin/ControlButton";
+import MultiplierControl from "@/components/Admin/MultiplierControl";
 import {
   anyFinalRoundPointsGiven,
+  getFinalRoundMultiplier,
   getFinalRoundPoints,
   getFinalRoundTeam,
   getTeamDisplayName,
@@ -56,38 +58,43 @@ function TeamTotals({ game, setGame, send }: FinalRoundPointTotalsProps) {
   }
 
   return (
-    <div className="flex flex-row flex-wrap items-center gap-3 border-t-2 border-blue-700 pt-3 font-sans">
+    <div className="flex flex-col gap-1.5 rounded-2xl bg-blue-900 p-2 font-sans">
       {totals.map((total, player) => {
         const team = getFinalRoundTeam(game, player);
         return (
           <div
             key={`final-team-total-${player}`}
-            className={`flex flex-row flex-wrap items-center gap-3 rounded-lg px-3 py-2 text-white ${
-              player === activePlace ? "bg-blue-700" : "bg-blue-950"
-            }`}
+            className={`rounded-lg px-2 py-1 text-white ${player === activePlace ? "bg-blue-700" : "bg-blue-950"}`}
           >
-            <div className="flex flex-col">
-              <span id={`finalRoundTeam${player}TitleText`} className="text-xs font-semibold uppercase">
-                {t("player")} {t("number", { count: player + 1 })} ·{" "}
-                {getTeamDisplayName(game.teams[team]?.name ?? "", team, t)}
-              </span>
-              <span id={`finalRoundTeam${player}TotalText`} className="text-2xl font-bold">
+            <p id={`finalRoundTeam${player}TitleText`} className="break-words text-xs font-semibold uppercase">
+              {t("player")} {t("number", { count: player + 1 })} ·{" "}
+              {getTeamDisplayName(game.teams[team]?.name ?? "", team, t)}
+            </p>
+            <div className="flex flex-row items-center justify-between gap-2">
+              <span id={`finalRoundTeam${player}TotalText`} className="text-xl font-bold leading-tight">
                 {t("number", { count: total })}
               </span>
+              <ControlButton
+                id={`finalRoundTeam${player}GivePointsButton`}
+                variant="success"
+                size="sm"
+                disabled={pointsGiven[player] || total === 0}
+                icon={pointsGiven[player] ? <Check size={16} /> : <Plus size={16} />}
+                onClick={() => givePoints(player)}
+              >
+                {pointsGiven[player] ? t("Points given") : t("Give {{count}} points", { count: total })}
+              </ControlButton>
             </div>
-            <ControlButton
-              id={`finalRoundTeam${player}GivePointsButton`}
-              variant="success"
-              size="sm"
-              disabled={pointsGiven[player] || total === 0}
-              icon={pointsGiven[player] ? <Check size={16} /> : <Plus size={16} />}
-              onClick={() => givePoints(player)}
-            >
-              {pointsGiven[player] ? t("Points given") : t("Give {{count}} points", { count: total })}
-            </ControlButton>
           </div>
         );
       })}
+      <MultiplierControl
+        inputId="finalRoundMultiplierInput"
+        value={getFinalRoundMultiplier(game)}
+        // Changing it after points were given would make the totals differ from the team scores.
+        disabled={anyFinalRoundPointsGiven(game)}
+        onChange={(value) => commit({ ...game, final_round_multiply: value })}
+      />
       <ControlButton
         id="finalRoundSwapTeamsButton"
         size="sm"
@@ -116,7 +123,7 @@ export default function FinalRoundPointTotals({ game, setGame, send }: FinalRoun
   const activePlace = game.is_final_second ? 1 : 0;
 
   return (
-    <div className="flex flex-row flex-wrap items-center justify-between gap-3 border-t-2 border-blue-700 pt-3">
+    <div className="font-oswald flex flex-col gap-2 rounded-2xl bg-blue-900 p-2">
       <div className="flex flex-row flex-wrap gap-2 font-sans">
         {[
           { title: "Round one", value: roundOneTotal },
@@ -137,7 +144,7 @@ export default function FinalRoundPointTotals({ game, setGame, send }: FinalRoun
           </div>
         ))}
       </div>
-      <div className="flex flex-row items-center gap-3">
+      <div className="flex flex-row items-center justify-between gap-2">
         <span className={`font-sans text-sm text-white ${won ? "font-bold" : "opacity-70"}`}>
           {won ? (
             <span className="flex flex-row items-center gap-1 text-warning-500">

@@ -2,6 +2,7 @@ import path from "node:path";
 import { expect, Locator, Page, test } from "@playwright/test";
 import { Setup } from "./lib/Setup.js";
 import { AdminPage } from "./models/AdminPage.js";
+import { BuzzerPage } from "./models/BuzzerPage.js";
 import { GamePage } from "./models/GamePage.js";
 import { LoginPage } from "./models/LoginPage.js";
 
@@ -14,6 +15,7 @@ const HOME_SIZES = [
   { width: 1440, height: 780 },
   { width: 1920, height: 950 },
 ];
+const HOST_SIZES = [...HOME_SIZES, { width: 1440, height: 900 }, { width: 1920, height: 1080 }];
 const GAME_SIZES = [{ width: 1024, height: 576 }, ...HOME_SIZES, { width: 1920, height: 1080 }];
 
 // Headless Chromium hides scrollbars by default, which also hides the overflow that they cause.
@@ -67,12 +69,49 @@ async function openGameWindow(s: Setup) {
   return { adminPage, page, gamePage: new GamePage(page) };
 }
 
+/** A game with the most content that the host screen must show at one time. */
+const FULL_GAME = {
+  rounds: [
+    {
+      question:
+        "Ano ang ginagawa ng buong pamilya habang naghihintay ng pagkain sa handaan, bago pa dumating ang lahat ng bisita?",
+      multiply: 2,
+      answers: Array.from({ length: 8 }, (_, i) => ({ ans: `Nagkukuwentuhan sila ${i + 1}`, pnt: 20 - i })),
+    },
+  ],
+  final_round: Array.from({ length: 5 }, (_, i) => ({
+    question:
+      i < 2
+        ? `Kung 6 PM ang nakasulat sa invite, anong oras talaga nagsisimula ang party ${i + 1}?`
+        : `Magbigay ng pagkain na laging nauubos ${i + 1}.`,
+    answers: [
+      ["Bibingka at puto bumbong", 45],
+      ["Suman", 20],
+    ],
+  })),
+  final_round_timers: [20, 25],
+};
+
+async function openHostScreen(s: Setup) {
+  const host = await s.host();
+  const adminPage = new AdminPage(host.page);
+  await useClassicScrollbars(host.page);
+  await host.page.locator("#gamePickerFileUpload").setInputFiles({
+    name: "full.json",
+    mimeType: "application/json",
+    buffer: Buffer.from(JSON.stringify(FULL_GAME)),
+  });
+  await expect(adminPage.startRoundOneButton).toBeVisible();
+  return { adminPage, page: host.page };
+}
+
 /** Gives every answer of the current final round player the most points. */
-async function answerFinalRound(adminPage: AdminPage) {
-  for (const answer of adminPage.finalRound.answers.slice(0, 4)) {
+async function answerFinalRound(adminPage: AdminPage, gameWindowAnswers: Locator[]) {
+  for (const [i, answer] of adminPage.finalRound.answers.slice(0, gameWindowAnswers.length).entries()) {
     await answer.input.fill("A long answer for the board");
     await answer.selector.selectOption({ index: 1 });
     await answer.reveal.click();
+    await expect(gameWindowAnswers[i]).toBeVisible();
     await answer.submit.click();
   }
 }
@@ -149,12 +188,12 @@ test("final round fits the game window", async ({ browser }) => {
   const { adminPage, page, gamePage } = await openGameWindow(new Setup(browser));
   const board = [page.locator("#finalRoundTitle"), gamePage.finalRoundTimerLabel];
   await adminPage.finalRound.button.click();
-  await answerFinalRound(adminPage);
+  await answerFinalRound(adminPage, gamePage.finalRound.answers[0].slice(0, 4));
   await expect(gamePage.finalRound.points[0][3]).toBeVisible();
   await expectToFit(page, [...board, gamePage.finalRound.points[0][3]]);
 
   await adminPage.startFinalRound2Button.click();
-  await answerFinalRound(adminPage);
+  await answerFinalRound(adminPage, gamePage.finalRound.answers[1].slice(0, 4));
   await adminPage.revealFirstRoundFinalButton.click();
   const winText = page.locator("#finalRoundWinText");
   await expect(winText).toBeVisible();
@@ -174,4 +213,102 @@ test("team vs team final round fits the game window", async ({ browser }) => {
     page.locator("#finalRoundTeam1TotalPointsText"),
     gamePage.finalRoundTimerLabel,
   ]);
+});
+
+test("host title screen fits the window", async ({ browser }) => {
+  const { adminPage, page } = await openHostScreen(new Setup(browser));
+
+  await expectToFit(
+    page,
+    [
+      adminPage.openGameWindowButton,
+      adminPage.settingsButton,
+      adminPage.startRoundOneButton,
+      adminPage.finalRound.button,
+      adminPage.playTitleMusicButton,
+      adminPage.pauseTitleMusicButton,
+      adminPage.uploadTitleMusicButton,
+    ],
+    HOST_SIZES
+  );
+});
+
+test("host round screen fits the window", async ({ browser }) => {
+  const { adminPage, page } = await openHostScreen(new Setup(browser));
+  await adminPage.startRoundOneButton.click();
+
+  await expectToFit(
+    page,
+    [
+      adminPage.currentRoundQuestionText,
+      ...adminPage.questions.slice(0, 8),
+      adminPage.team0GivePointsButton,
+      adminPage.team1GivePointsButton,
+      adminPage.team0MistakeButton,
+      adminPage.team1MistakeButton,
+      adminPage.showMistakeButton,
+      adminPage.resetMistakesButton,
+      adminPage.hideQuestionsInput,
+      adminPage.multiplierInput,
+      adminPage.nextRoundButton,
+      adminPage.playTitleMusicButton,
+    ],
+    HOST_SIZES
+  );
+});
+
+for (const teamMode of [false, true]) {
+  test(`host final round screen fits the window${teamMode ? " in team vs team mode" : ""}`, async ({ browser }) => {
+    const { adminPage, page } = await openHostScreen(new Setup(browser));
+    if (teamMode) {
+      await adminPage.openSettings();
+      await page.locator("#finalRoundTeamsInput").check();
+      await adminPage.settingsButton.click();
+    }
+    await adminPage.finalRound.button.click();
+
+    const rows = adminPage.finalRound.answers.slice(0, 5);
+    const controls = [
+      ...rows.flatMap((row) => [row.input, row.reveal, row.selector, row.submit]),
+      adminPage.startTimerButton,
+      adminPage.resetTimerButton,
+      page.locator(teamMode ? "#finalRoundTeam1GivePointsButton" : "#finalRoundPointTotal2TotalText"),
+    ];
+    await expectToFit(page, [...controls, adminPage.startFinalRound2Button], HOST_SIZES);
+
+    for (const row of rows) {
+      await row.input.fill("Bibingka at puto bumbong");
+      // An input saves 400 ms after the last key. Faster typing than a person can do may lose answers.
+      await page.waitForTimeout(600);
+    }
+    // Player 2's rows show what player 1 said.
+    await adminPage.startFinalRound2Button.click();
+    await expect(page.locator("#alreadyAnswered4Button")).toBeVisible();
+
+    // The host compares this text with the new answer, so it must not end with "...".
+    await page.setViewportSize({ width: 1280, height: 650 });
+    const partnerAnswers = page.locator("b", { hasText: "Bibingka at puto bumbong" });
+    await expect(partnerAnswers).toHaveCount(5);
+    expect(await partnerAnswers.evaluateAll((all) => all.filter((b) => b.scrollWidth > b.clientWidth).length)).toBe(0);
+    await expectToFit(
+      page,
+      [
+        ...controls,
+        adminPage.backToRound1FinalButton,
+        adminPage.revealFirstRoundFinalButton,
+        page.locator("#alreadyAnswered4Button"),
+      ],
+      HOST_SIZES
+    );
+  });
+}
+
+test("host sees a buzz without opening the buzzer panel", async ({ browser }) => {
+  const s = new Setup(browser);
+  const { adminPage, page } = await openHostScreen(s);
+  const player = await s.addPlayer();
+  await adminPage.startRoundOneButton.click();
+  await new BuzzerPage(player.page).buzzerButton.click();
+
+  await expectToFit(page, [adminPage.players.buzzed[0].name, adminPage.clearBuzzersButton], HOST_SIZES);
 });
