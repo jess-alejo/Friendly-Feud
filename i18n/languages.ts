@@ -4,6 +4,7 @@ export const languageOptions = [
   { code: "id", label: "Indonesian", translationKey: "indonesian" },
   { code: "et", label: "Estonian", translationKey: "estonian" },
   { code: "fr", label: "Français", translationKey: "french" },
+  { code: "fil", label: "Filipino", translationKey: "filipino" },
 ] as const;
 
 export type SupportedLanguage = (typeof languageOptions)[number]["code"];

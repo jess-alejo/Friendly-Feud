@@ -51,3 +51,16 @@ test("language switcher changes content language", async ({ page }) => {
   await page.locator("#languageInput").selectOption("fr");
   await expect(hostButton).toHaveText("Régie");
 });
+
+test("language choice stays Filipino after a reload", async ({ page }) => {
+  await page.goto("/");
+
+  const hostButton = page.getByTestId("hostRoomButton");
+  const languageInput = page.locator("#languageInput");
+  await languageInput.selectOption("fil");
+  await expect(hostButton).toHaveText("Mag-host");
+
+  await page.reload();
+  await expect(languageInput).toHaveValue("fil");
+  await expect(hostButton).toHaveText("Mag-host");
+});
