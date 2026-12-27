@@ -112,6 +112,8 @@ fnm install
 
 `fnm install` reads the Node.js version from `.nvmrc`. If your shell uses a different version, the script finds the correct one through fnm.
 
+Connect the charger and keep the lid open. The script keeps the Mac and the display awake while it runs, but the Mac may still sleep if you close the lid.
+
 Start the game:
 
 ```bash
@@ -121,18 +123,18 @@ Start the game:
 Open [localhost:8000](http://localhost:8000/) when the script prints that the game is ready. Press Ctrl+C to stop all services.
 
 - The first start needs an internet connection to download packages. Later starts work offline.
-- After you pull changes to `package-lock.json`, run `npm ci` with the Node.js version from `.nvmrc`.
+- After you pull changes to `package-lock.json`, run `fnm exec npm ci` in the root of the repository.
 - The script uses ports 8000, 3000, and 8080. It stops with a message if one of them is in use.
 - Rooms, uploaded logos, and uploaded music are lost when you stop the script.
 
 The nginx configuration is in [scripts/nginx-local.conf](../scripts/nginx-local.conf). It does not change the Homebrew nginx configuration.
 
-To run the end-to-end tests against this setup, start the game and then run this in a second terminal:
+To run the end-to-end tests against this setup, start the game and then run this in a second terminal, from the root of the repository:
 
 ```bash
-npx playwright install chromium
+fnm exec npx playwright install chromium
 cd e2e
-PLAYWRIGHT_BASE_URL=http://localhost:8000 npx playwright test
+PLAYWRIGHT_BASE_URL=http://localhost:8000 fnm exec --using=../.nvmrc npx playwright test
 ```
 
 ## End-to-End Testing

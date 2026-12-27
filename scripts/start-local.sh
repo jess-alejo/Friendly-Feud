@@ -7,6 +7,7 @@ cd "$(dirname "${BASH_SOURCE[0]}")/.."
 repo_dir=$PWD
 run_dir=""
 pids=()
+names=()
 
 fail() {
   echo "Error: $*" >&2
@@ -65,6 +66,7 @@ start() {
   "$@" &
   pid=$!
   pids+=("$pid")
+  names+=("$name")
   for _ in $(seq 60); do
     kill -0 "$pid" 2>/dev/null || fail "The $name stopped during startup."
     if nc -z 127.0.0.1 "$port" 2>/dev/null; then
@@ -96,6 +98,10 @@ for port in 8000 3000 8080; do
   require_free_port "$port"
 done
 
+# Keep the Mac and the display awake until this script exits. Sleep pauses the
+# build, drops the game connections, and turns the projector dark.
+caffeinate -dis -w $$ &
+
 # npm writes this file last, so it is missing after an interrupted install.
 if [ ! -f node_modules/.package-lock.json ]; then
   echo "Installing npm packages..."
@@ -122,8 +128,8 @@ echo "Press Ctrl+C to stop it."
 
 # Check each pid by itself: "kill -0" with several pids succeeds if any is alive.
 while true; do
-  for pid in "${pids[@]}"; do
-    kill -0 "$pid" 2>/dev/null || fail "A service stopped. See the messages above."
+  for i in "${!pids[@]}"; do
+    kill -0 "${pids[$i]}" 2>/dev/null || fail "The ${names[$i]} stopped. See the messages above."
   done
   sleep 1
 done
