@@ -62,7 +62,7 @@
         }
       ],
       "multiply": 1,
-      "question": "Name a household chore na ayaw ng mga bata."
+      "question": "Gawaing bahay na ayaw ng mga bata."
     },
     {
       "answers": [
@@ -118,7 +118,7 @@
         }
       ],
       "multiply": 2,
-      "question": "Name a type of friend na nasa bawat barkada."
+      "question": "Anong klaseng kaibigan ang laging meron sa barkada?"
     },
     {
       "answers": [
@@ -180,6 +180,16 @@
   "final_round": [
     {
       "answers": [
+        ["Sabado", 36],
+        ["Biyernes", 29],
+        ["Linggo", 26],
+        ["Lunes", 3],
+        ["Miyerkules", 2]
+      ],
+      "question": "Mula Lunes hanggang Linggo, anong araw ang pinakamasaya?"
+    },
+    {
+      "answers": [
         ["Tubig", 33],
         ["Itlog", 20],
         ["Ulam", 16],
@@ -187,7 +197,7 @@
         ["Yelo", 7],
         ["Ketchup", 5]
       ],
-      "question": "Name something na nasa loob ng ref."
+      "question": "Kadalasang nasa loob ng ref."
     },
     {
       "answers": [
@@ -218,18 +228,8 @@
         ["Anghel", 8],
         ["Lamok", 6]
       ],
-      "question": "Name something na lumilipad."
-    },
-    {
-      "answers": [
-        ["Sabado", 36],
-        ["Biyernes", 29],
-        ["Linggo", 26],
-        ["Lunes", 3],
-        ["Miyerkules", 2]
-      ],
-      "question": "Ano ang pinakamasayang araw ng linggo?"
+      "question": "Name something na may pakpak."
     }
   ],
-  "final_round_timers": [20, 25]
+  "final_round_timers": [25, 30]
 }

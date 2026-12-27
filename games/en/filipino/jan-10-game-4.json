@@ -4,27 +4,31 @@
       "answers": [
         {
           "ans": "Trip to Jerusalem",
-          "pnt": 28
+          "pnt": 26
         },
         {
           "ans": "Pabitin",
-          "pnt": 21
+          "pnt": 19
+        },
+        {
+          "ans": "Bring Me",
+          "pnt": 16
         },
         {
           "ans": "Hampas-Palayok",
-          "pnt": 17
+          "pnt": 14
         },
         {
           "ans": "Calamansi Relay",
-          "pnt": 12
-        },
-        {
-          "ans": "Stop Dance",
           "pnt": 9
         },
         {
+          "ans": "Stop Dance",
+          "pnt": 7
+        },
+        {
           "ans": "Newspaper Dance",
-          "pnt": 8
+          "pnt": 5
         }
       ],
       "multiply": 1,
@@ -79,7 +83,7 @@
           "pnt": 19
         },
         {
-          "ans": "Isaw",
+          "ans": "Isaw / BBQ",
           "pnt": 17
         },
         {
@@ -95,7 +99,7 @@
           "pnt": 8
         },
         {
-          "ans": "Mais",
+          "ans": "Ice Scramble",
           "pnt": 5
         }
       ],
@@ -162,23 +166,27 @@
       "answers": [
         {
           "ans": "Birthday",
-          "pnt": 39
+          "pnt": 36
         },
         {
-          "ans": "Graduation",
+          "ans": "Pasko / New Year",
           "pnt": 19
         },
         {
-          "ans": "Kasal",
+          "ans": "Fiesta",
           "pnt": 15
         },
         {
-          "ans": "Binyag",
-          "pnt": 12
+          "ans": "Graduation",
+          "pnt": 11
         },
         {
-          "ans": "Anniversary",
-          "pnt": 9
+          "ans": "Kasal",
+          "pnt": 8
+        },
+        {
+          "ans": "Binyag",
+          "pnt": 6
         }
       ],
       "multiply": 2,
@@ -195,7 +203,7 @@
         ["Mango", 9],
         ["Strawberry", 5]
       ],
-      "question": "Name a flavor ng ice cream."
+      "question": "Kadalasang flavor ng ice cream."
     },
     {
       "answers": [
@@ -239,5 +247,5 @@
       "question": "Saan laging may mahabang pila?"
     }
   ],
-  "final_round_timers": [20, 25]
+  "final_round_timers": [25, 30]
 }

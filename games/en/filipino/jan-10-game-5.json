@@ -58,7 +58,7 @@
         }
       ],
       "multiply": 1,
-      "question": "Ano ang ginagawa ng pamilya bago mag-group picture?"
+      "question": "Sa reunion, ano ang ginagawa bago mag-group picture?"
     },
     {
       "answers": [
@@ -88,7 +88,7 @@
         }
       ],
       "multiply": 1,
-      "question": "Ano ang makikita mo sa bahay pagkatapos ng party?"
+      "question": "Kadalasang makikita sa bahay pagkatapos ng party."
     },
     {
       "answers": [
@@ -192,14 +192,13 @@
     },
     {
       "answers": [
-        ["10", 24],
-        ["20", 22],
-        ["15", 16],
-        ["30", 14],
-        ["5", 11],
-        ["50", 6]
+        ["Electric Fan", 32],
+        ["Gulong", 24],
+        ["Mundo", 16],
+        ["Trumpo", 13],
+        ["Mata", 8]
       ],
-      "question": "Ilan ang mga pinsan mo?"
+      "question": "Name something na umiikot."
     },
     {
       "answers": [
@@ -207,20 +206,20 @@
         ["Pinto", 22],
         ["Lubid", 16],
         ["Kurtina", 12],
-        ["Kariton", 9]
+        ["Kalesa", 9]
       ],
-      "question": "Name something na hinihila."
+      "question": "Bagay na hinihila."
     },
     {
       "answers": [
         ["Bulaklak", 33],
-        ["Pabango", 25],
+        ["Cologne", 25],
         ["Bagong luto", 14],
         ["Sabon", 12],
         ["Baby", 9]
       ],
-      "question": "Name something na mabango."
+      "question": "Madalas inaamoy dahil mabango."
     }
   ],
-  "final_round_timers": [20, 25]
+  "final_round_timers": [25, 30]
 }

@@ -62,7 +62,7 @@
         }
       ],
       "multiply": 1,
-      "question": "Name a place abroad na maraming Pinoy."
+      "question": "Lugar sa abroad na maraming Pinoy."
     },
     {
       "answers": [
@@ -96,7 +96,7 @@
         }
       ],
       "multiply": 1,
-      "question": "Name a favorite baon sa school."
+      "question": "Kadalasang baon sa school."
     },
     {
       "answers": [
@@ -180,136 +180,55 @@
   "final_round": [
     {
       "answers": [
-        [
-          "J",
-          30
-        ],
-        [
-          "B",
-          22
-        ],
-        [
-          "A",
-          14
-        ],
-        [
-          "M",
-          12
-        ],
-        [
-          "K",
-          8
-        ],
-        [
-          "R",
-          6
-        ]
+        ["J", 30],
+        ["B", 22],
+        ["A", 14],
+        ["M", 12],
+        ["K", 8],
+        ["R", 6]
       ],
       "question": "Name a letter na simula ng maraming palayaw ng Pinoy."
     },
     {
       "answers": [
-        [
-          "Libro",
-          28
-        ],
-        [
-          "Pera",
-          19
-        ],
-        [
-          "Eroplano",
-          16
-        ],
-        [
-          "Tissue",
-          14
-        ],
-        [
-          "Saranggola",
-          9
-        ]
+        ["Libro", 28],
+        ["Pera", 19],
+        ["Eroplano", 16],
+        ["Tissue", 14],
+        ["Saranggola", 9]
       ],
-      "question": "Name something made of paper."
+      "question": "Mga bagay na gawa sa papel."
     },
     {
       "answers": [
-        [
-          "100 pesos",
-          40
-        ],
-        [
-          "50 pesos",
-          24
-        ],
-        [
-          "150 pesos",
-          14
-        ],
-        [
-          "200 pesos",
-          11
-        ],
-        [
-          "20 pesos",
-          5
-        ]
+        ["100 pesos", 40],
+        ["50 pesos", 24],
+        ["150 pesos", 14],
+        ["200 pesos", 11],
+        ["20 pesos", 5]
       ],
       "question": "Magkano ang baon ng high school student sa isang araw?"
     },
     {
       "answers": [
-        [
-          "Palaka",
-          40
-        ],
-        [
-          "Kangaroo",
-          25
-        ],
-        [
-          "Rabbit",
-          13
-        ],
-        [
-          "Tipaklong",
-          9
-        ],
-        [
-          "Unggoy",
-          5
-        ]
+        ["Palaka", 40],
+        ["Kangaroo", 25],
+        ["Rabbit", 13],
+        ["Tipaklong", 9],
+        ["Unggoy", 5]
       ],
       "question": "Magbigay ng hayop na magaling tumalon."
     },
     {
       "answers": [
-        [
-          "Tubig",
-          26
-        ],
-        [
-          "Salabat",
-          21
-        ],
-        [
-          "Gamot",
-          20
-        ],
-        [
-          "Calamansi Juice",
-          17
-        ],
-        [
-          "Tea",
-          8
-        ]
+        ["Tubig", 26],
+        ["Salabat", 21],
+        ["Gamot", 20],
+        ["Calamansi Juice", 17],
+        ["Tea", 8]
       ],
       "question": "Ano ang iniinom mo kapag may ubo o sipon?"
     }
   ],
-  "final_round_timers": [
-    20,
-    25
-  ]
+  "final_round_timers": [25, 30]
 }

@@ -180,136 +180,55 @@
   "final_round": [
     {
       "answers": [
-        [
-          "Passport",
-          52
-        ],
-        [
-          "Ticket",
-          22
-        ],
-        [
-          "Maleta",
-          12
-        ],
-        [
-          "ID",
-          6
-        ],
-        [
-          "Pera",
-          4
-        ]
+        ["Passport", 52],
+        ["Ticket", 22],
+        ["Maleta", 12],
+        ["ID", 6],
+        ["Pera", 4]
       ],
-      "question": "Name something you need sa airport."
+      "question": "Kadalasang dala pag nagpunta sa airport."
     },
     {
       "answers": [
-        [
-          "Baguio",
-          58
-        ],
-        [
-          "Tagaytay",
-          23
-        ],
-        [
-          "Sagada",
-          8
-        ],
-        [
-          "Bukidnon",
-          5
-        ],
-        [
-          "Batanes",
-          3
-        ]
+        ["Baguio", 58],
+        ["Tagaytay", 23],
+        ["Sagada", 8],
+        ["Bukidnon", 5],
+        ["Batanes", 3]
       ],
       "question": "Magbigay ng malamig na lugar sa Pilipinas."
     },
     {
       "answers": [
-        [
-          "Sako ng bigas",
-          23
-        ],
-        [
-          "Ref",
-          21
-        ],
-        [
-          "Bato",
-          17
-        ],
-        [
-          "Kotse",
-          14
-        ],
-        [
-          "Elepante",
-          11
-        ],
-        [
-          "Aparador",
-          6
-        ]
+        ["Sako ng bigas", 23],
+        ["Ref", 21],
+        ["Bato", 17],
+        ["Kotse", 14],
+        ["Barbell", 11],
+        ["Aparador", 6]
       ],
-      "question": "Name something heavy."
+      "question": "Bagay na mabigat buhatin."
     },
     {
       "answers": [
-        [
-          "Regalo",
-          40
-        ],
-        [
-          "Lumpia",
-          23
-        ],
-        [
-          "Suman",
-          12
-        ],
-        [
-          "Libro",
-          9
-        ],
-        [
-          "Sandwich",
-          6
-        ]
+        ["Regalo", 40],
+        ["Lumpia", 23],
+        ["Suman", 12],
+        ["Libro", 9],
+        ["Sandwich", 6]
       ],
-      "question": "Ano ang binabalot?"
+      "question": "Kadalasang binabalot."
     },
     {
       "answers": [
-        [
-          "Ingat!",
-          47
-        ],
-        [
-          "Bye!",
-          24
-        ],
-        [
-          "God bless",
-          12
-        ],
-        [
-          "Text ka ha",
-          9
-        ],
-        [
-          "Balik ka",
-          5
-        ]
+        ["Ingat!", 47],
+        ["Bye!", 24],
+        ["God bless", 12],
+        ["Text ka ha", 9],
+        ["Balik ka", 5]
       ],
       "question": "Ano ang sinasabi mo sa taong paalis?"
     }
   ],
-  "final_round_timers": [
-    20,
-    25
-  ]
+  "final_round_timers": [25, 30]
 }

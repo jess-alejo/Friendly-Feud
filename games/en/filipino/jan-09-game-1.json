@@ -96,7 +96,7 @@
         }
       ],
       "multiply": 1,
-      "question": "Name something you always see in a jeepney."
+      "question": "Name something na makikita sa jeepney."
     },
     {
       "answers": [
@@ -148,7 +148,7 @@
         }
       ],
       "multiply": 2,
-      "question": "Bakit late ang isang pamilya sa party?"
+      "question": "Kadalasang dahilan bakit na-late sa party o event."
     },
     {
       "answers": [
@@ -180,144 +180,57 @@
   "final_round": [
     {
       "answers": [
-        [
-          "Itlog",
-          24
-        ],
-        [
-          "Sinangag",
-          21
-        ],
-        [
-          "Longganisa",
-          17
-        ],
-        [
-          "Pandesal",
-          15
-        ],
-        [
-          "Tuyo",
-          12
-        ],
-        [
-          "Champorado",
-          6
-        ]
+        ["Itlog", 24],
+        ["Sinangag", 21],
+        ["Longganisa", 17],
+        ["Pandesal", 15],
+        ["Tuyo", 12],
+        ["Champorado", 6]
       ],
-      "question": "Magbigay ng pagkaing Pinoy sa almusal."
+      "question": "Pagkaing Pinoy sa almusal."
     },
     {
       "answers": [
-        [
-          "7 PM",
-          38
-        ],
-        [
-          "8 PM",
-          26
-        ],
-        [
-          "6:30 PM",
-          15
-        ],
-        [
-          "6 PM",
-          12
-        ],
-        [
-          "9 PM",
-          6
-        ]
+        ["7 PM", 38],
+        ["8 PM", 26],
+        ["6:30 PM", 15],
+        ["6 PM", 12],
+        ["9 PM", 6]
       ],
       "question": "Kung 6 PM ang nakasulat sa invite, anong oras talaga nagsisimula ang party?"
     },
     {
       "answers": [
-        [
-          "Saging",
-          27
-        ],
-        [
-          "Araw",
-          24
-        ],
-        [
-          "Mangga",
-          18
-        ],
-        [
-          "Sisiw",
-          10
-        ],
-        [
-          "Lemon",
-          8
-        ],
-        [
-          "Mais",
-          7
-        ]
+        ["Saging", 27],
+        ["Araw", 24],
+        ["Mangga", 18],
+        ["Sisiw", 10],
+        ["Lemon", 8],
+        ["Mais", 7]
       ],
-      "question": "Name something yellow."
+      "question": "Name something na kulay dilaw."
     },
     {
       "answers": [
-        [
-          "Library",
-          40
-        ],
-        [
-          "Simbahan",
-          32
-        ],
-        [
-          "Ospital",
-          11
-        ],
-        [
-          "Classroom",
-          9
-        ],
-        [
-          "Sinehan",
-          6
-        ]
+        ["Library", 40],
+        ["Simbahan", 32],
+        ["Ospital", 11],
+        ["Classroom", 9],
+        ["Sinehan", 6]
       ],
       "question": "Saan ka dapat tahimik?"
     },
     {
       "answers": [
-        [
-          "10",
-          23
-        ],
-        [
-          "5",
-          20
-        ],
-        [
-          "7",
-          19
-        ],
-        [
-          "8",
-          14
-        ],
-        [
-          "1",
-          12
-        ],
-        [
-          "3",
-          6
-        ]
+        ["10", 23],
+        ["5", 20],
+        ["7", 19],
+        ["8", 14],
+        ["1", 12],
+        ["3", 6]
       ],
       "question": "From 1 to 10, gaano ka kagaling kumanta?"
     }
   ],
-  "final_round_timers": [
-    20,
-    25
-  ]
+  "final_round_timers": [25, 30]
 }
