@@ -38,7 +38,7 @@ function TeamPanel({ game, updateGame, send, team, pointsGiven, setPointsGiven, 
 
   return (
     <div
-      className={`flex flex-col items-center gap-3 rounded-2xl border-4 bg-secondary-300 p-4 transition-all ${
+      className={`flex flex-col items-center gap-2 rounded-2xl border-4 bg-secondary-300 p-2 transition-all ${
         buzzedFirst ? "border-warning-500 shadow-lg ring-4 ring-warning-200" : "border-transparent"
       }`}
     >
@@ -54,7 +54,7 @@ function TeamPanel({ game, updateGame, send, team, pointsGiven, setPointsGiven, 
         {teamName}
       </p>
       <div
-        className="font-oswald flex w-full items-center justify-center rounded-lg border-8 border-black bg-gradient-to-tr from-primary-900 to-primary-500 py-2"
+        className="font-oswald flex w-full items-center justify-center rounded-lg border-4 border-black bg-gradient-to-tr from-primary-900 to-primary-500 py-1"
         aria-label={t("Team score")}
       >
         <span id={`adminTeam${team}Score`} className="text-5xl font-bold text-white">
@@ -146,19 +146,19 @@ export default function RoundStage(props: RoundStageProps) {
   }
 
   return (
-    <div className="grid grid-cols-2 gap-4 lg:grid-cols-[11rem_minmax(0,1fr)_11rem]">
+    <div className="grid grid-cols-2 gap-2 lg:grid-cols-[10rem_minmax(0,1fr)_10rem]">
       <div className="order-2 lg:order-1">
         <TeamPanel {...props} team={0} firstBuzz={firstBuzz} />
       </div>
 
-      <div className="order-1 col-span-2 flex min-w-0 flex-col gap-3 lg:order-2 lg:col-span-1">
+      <div className="order-1 col-span-2 flex min-w-0 flex-col gap-2 lg:order-2 lg:col-span-1">
         {/* ROUND POINTS AND MULTIPLIER */}
         <div className="flex flex-row flex-wrap items-center justify-center gap-4">
-          <div className="font-oswald flex flex-col items-center rounded-lg border-8 border-black bg-gradient-to-tr from-primary-900 to-primary-500 px-6 py-1">
+          <div className="font-oswald flex flex-row items-center gap-3 rounded-lg border-4 border-black bg-gradient-to-tr from-primary-900 to-primary-500 px-4">
             <span id="pointsText" className="text-xs font-semibold uppercase tracking-wider text-white opacity-80">
               {t("Points")}
             </span>
-            <span id="pointsNumberText" className="text-4xl font-bold leading-tight text-white">
+            <span id="pointsNumberText" className="text-3xl font-bold leading-tight text-white">
               {t("number", { count: roundPoints })}
             </span>
           </div>
@@ -166,15 +166,15 @@ export default function RoundStage(props: RoundStageProps) {
         </div>
 
         {/* QUESTION */}
-        <div className="flex flex-col items-center gap-2 rounded-xl bg-secondary-300 p-3 sm:flex-row sm:justify-between">
-          <p id="currentRoundQuestionText" className="text-center text-2xl font-bold text-foreground sm:text-left">
-            {round.question}
-          </p>
-          <HideGameQuestions game={game} setGame={props.setGame} send={send} />
-        </div>
+        <p
+          id="currentRoundQuestionText"
+          className="rounded-xl bg-secondary-300 px-3 py-1 text-center text-xl font-bold leading-snug text-foreground"
+        >
+          {round.question}
+        </p>
 
         {/* ANSWER BOARD */}
-        <div className="font-oswald grid grid-flow-col grid-cols-1 gap-2 rounded-2xl bg-black p-3 sm:grid-cols-2 sm:grid-rows-4">
+        <div className="font-oswald grid grid-flow-col grid-cols-1 gap-2 rounded-2xl bg-black p-2 sm:grid-cols-2 sm:grid-rows-4">
           {round.answers.map((answer, index) => (
             <button
               key={`answer-${index}`}
@@ -183,14 +183,16 @@ export default function RoundStage(props: RoundStageProps) {
               aria-pressed={answer.trig}
               title={answer.trig ? t("Click to hide this answer") : t("Click to reveal this answer")}
               onClick={() => toggleAnswer(index)}
-              className={`group flex min-h-16 flex-row items-stretch overflow-hidden rounded-md border-4 text-left uppercase transition-all ${
+              className={`group flex min-h-[clamp(3.5rem,9vh,6rem)] flex-row items-stretch overflow-hidden rounded-md border-4 text-left uppercase transition-all ${
                 answer.trig
                   ? "border-white bg-gradient-to-t from-primary-900 via-primary-500 to-primary-700"
                   : "border-dashed border-primary-300 bg-primary-900 opacity-80 hover:border-solid hover:border-white hover:opacity-100"
               }`}
             >
-              <span className="flex min-w-0 grow flex-col justify-center px-3 py-1">
-                <span className="truncate text-xl font-bold text-white sm:text-2xl">{answer.ans}</span>
+              <span className="flex min-w-0 grow flex-col justify-center px-3">
+                <span className="truncate text-xl font-bold leading-tight text-white sm:text-2xl sm:leading-tight">
+                  {answer.ans}
+                </span>
                 <span className="flex flex-row items-center gap-1 text-xs font-semibold normal-case text-white opacity-80">
                   {answer.trig ? <Eye size={14} /> : <EyeOff size={14} />}
                   {answer.trig ? t("Showing on TV") : t("Hidden - click to reveal")}
@@ -198,7 +200,7 @@ export default function RoundStage(props: RoundStageProps) {
               </span>
               <span
                 id={`answer${index}PointsText`}
-                className="flex w-16 shrink-0 items-center justify-center border-l-2 border-primary-900 text-2xl font-bold text-white"
+                className="flex w-12 shrink-0 items-center justify-center border-l-2 border-primary-900 text-2xl font-bold text-white"
               >
                 {t("number", { count: answer.pnt })}
               </span>
@@ -229,6 +231,7 @@ export default function RoundStage(props: RoundStageProps) {
           >
             {t("Reset Strikes")}
           </ControlButton>
+          <HideGameQuestions game={game} setGame={props.setGame} send={send} />
         </div>
       </div>
 

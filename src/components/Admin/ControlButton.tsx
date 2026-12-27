@@ -13,8 +13,8 @@ const VARIANTS: Record<ControlVariant, string> = {
 
 const SIZES: Record<ControlSize, string> = {
   sm: "gap-1.5 px-3 py-1.5 text-sm",
-  md: "gap-2 px-4 py-2.5 text-base",
-  lg: "gap-3 px-5 py-4 text-xl",
+  md: "gap-2 px-3 py-1.5 text-base",
+  lg: "gap-2 px-5 py-1.5 text-xl",
 };
 
 interface ControlButtonProps extends ButtonHTMLAttributes<HTMLButtonElement> {

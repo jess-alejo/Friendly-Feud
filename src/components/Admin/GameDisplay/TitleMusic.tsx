@@ -30,14 +30,15 @@ function isMp3File(file: File, rawData: ArrayBuffer) {
 export default function TitleMusic({ send, room, game, setGame, isPlaying, setIsPlaying }: TitleMusicProps) {
   const { t } = useTranslation();
   const uploadInputRef = useRef<HTMLInputElement | null>(null);
-  const baseButton = "inline-flex grow items-center justify-center gap-1.5 rounded-xl border-2 px-3 py-2 font-semibold";
+  const baseButton =
+    "inline-flex grow items-center justify-center gap-1.5 rounded-xl border-2 px-3 py-1.5 font-semibold";
   const playButtonClass = isPlaying
     ? `${baseButton} border-success-900 bg-success-700 text-white`
     : `${baseButton} border-secondary-700 bg-secondary-300 text-foreground hover:bg-secondary-500`;
   const pauseButtonClass = `${baseButton} border-secondary-700 bg-secondary-300 text-foreground hover:bg-secondary-500`;
 
   return (
-    <div className="flex flex-col gap-2">
+    <div className="flex flex-col gap-1">
       <div className="flex flex-row gap-2">
         <button
           id="playTitleMusicButton"

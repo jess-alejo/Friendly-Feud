@@ -164,7 +164,7 @@ export default function AdminPage({ ws, game, setGame, room, quitGame, playerId 
   }
 
   return (
-    <div className="flex flex-col gap-4 p-3 md:p-4">
+    <div className="flex flex-col gap-2 p-2">
       <AdminHeader
         room={room}
         setupOpen={setupOpen}
@@ -190,11 +190,11 @@ export default function AdminPage({ ws, game, setGame, room, quitGame, playerId 
 
       {game.rounds != null && <ScreenNav {...controls} resetPointsGiven={() => setPointsGiven(false)} />}
 
-      <div className="grid items-start gap-4 xl:grid-cols-[minmax(0,1fr)_18rem]">
+      <div className="grid items-start gap-2 xl:grid-cols-[minmax(0,1fr)_18rem]">
         <section
           id="adminStage"
           aria-label="Game controls"
-          className="min-w-0 rounded-2xl border-2 border-secondary-500 bg-secondary-200 p-4 shadow-sm"
+          className="min-w-0 rounded-2xl border-2 border-secondary-500 bg-secondary-200 p-2 shadow-sm"
         >
           {stage}
         </section>

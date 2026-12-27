@@ -42,7 +42,7 @@ export default function ScreenNav({ game, updateGame, send, resetPointsGiven }: 
   }
 
   return (
-    <div className="flex flex-col gap-3 rounded-2xl border-2 border-secondary-500 bg-secondary-200 p-3 shadow-sm xl:flex-row xl:items-center xl:justify-between">
+    <div className="flex flex-col gap-2 rounded-2xl border-2 border-secondary-500 bg-secondary-200 px-3 py-1 shadow-sm xl:flex-row xl:items-center xl:justify-between">
       <div className="flex flex-row items-center gap-3">
         <span className="relative flex size-3">
           <span className="absolute inline-flex size-full animate-ping rounded-full bg-failure-500 opacity-75" />
@@ -89,7 +89,7 @@ export default function ScreenNav({ game, updateGame, send, resetPointsGiven }: 
           {t("Start Round 1")}
         </ControlButton>
 
-        <div className="flex flex-row items-center gap-1 rounded-xl border-2 border-secondary-700 bg-secondary-300 p-1">
+        <div className="flex flex-row items-center gap-1 rounded-xl border-2 border-secondary-700 bg-secondary-300">
           <button
             id="previousRoundButton"
             type="button"
@@ -104,7 +104,7 @@ export default function ScreenNav({ game, updateGame, send, resetPointsGiven }: 
           <select
             id="roundSelector"
             aria-label={t("Jump to round")}
-            className="rounded-lg bg-secondary-300 px-2 py-1.5 font-semibold text-foreground"
+            className="rounded-lg bg-secondary-300 px-1 py-1.5 font-semibold text-foreground"
             value={game.round}
             onChange={(e) => goToRound(parseInt(e.target.value))}
           >
