@@ -6,11 +6,12 @@
 3. [Setup Instructions](#setup-instructions)
 4. [Quick Start](#quick-start)
 5. [Running Development](#running-development)
-6. [End-to-End Testing](#end-to-end-testing)
-7. [Frontend Overview](#frontend-overview)
-8. [Backend Overview](#backend-overview)
-9. [Troubleshooting](#troubleshooting)
-10. [Contributing Guidelines](#contributing-guidelines)
+6. [Running Locally Without Docker](#running-locally-without-docker)
+7. [End-to-End Testing](#end-to-end-testing)
+8. [Frontend Overview](#frontend-overview)
+9. [Backend Overview](#backend-overview)
+10. [Troubleshooting](#troubleshooting)
+11. [Contributing Guidelines](#contributing-guidelines)
 
 ## Project Structure
 ```plaintext
@@ -97,6 +98,44 @@ Access the application at [localhost/](http://localhost/)
 The compose files should automatically be selected by the Makefile, but you can:
 - check out the [Linux version](../docker/docker-compose.yaml) if on Linux or Macos
 - check out the [WSL version](../docker/docker-compose-dev-wsl.yaml) if on Windows
+
+## Running Locally Without Docker
+
+Use this setup to host a game from one Mac. It runs the production build of the frontend, the backend, and nginx. Only this computer can connect.
+
+Install the tools once:
+
+```bash
+brew install go nginx fnm
+fnm install
+```
+
+`fnm install` reads the Node.js version from `.nvmrc`. If your shell uses a different version, the script finds the correct one through fnm.
+
+Connect the charger and keep the lid open. The script keeps the Mac and the display awake while it runs, but the Mac may still sleep if you close the lid.
+
+Start the game:
+
+```bash
+./scripts/start-local.sh
+```
+
+Open [localhost:8000](http://localhost:8000/) when the script prints that the game is ready. Press Ctrl+C to stop all services.
+
+- The first start needs an internet connection to download packages. Later starts work offline.
+- After you pull changes to `package-lock.json`, run `fnm exec npm ci` in the root of the repository.
+- The script uses ports 8000, 3000, and 8080. It stops with a message if one of them is in use.
+- Rooms, uploaded logos, and uploaded music are lost when you stop the script.
+
+The nginx configuration is in [scripts/nginx-local.conf](../scripts/nginx-local.conf). It does not change the Homebrew nginx configuration.
+
+To run the end-to-end tests against this setup, start the game and then run this in a second terminal, from the root of the repository:
+
+```bash
+fnm exec npx playwright install chromium
+cd e2e
+PLAYWRIGHT_BASE_URL=http://localhost:8000 fnm exec --using=../.nvmrc npx playwright test
+```
 
 ## End-to-End Testing
 
