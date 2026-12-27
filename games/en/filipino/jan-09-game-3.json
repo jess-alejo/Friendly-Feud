@@ -1,0 +1,323 @@
+{
+  "rounds": [
+    {
+      "answers": [
+        {
+          "ans": "Christmas Tree",
+          "pnt": 34
+        },
+        {
+          "ans": "Parol",
+          "pnt": 26
+        },
+        {
+          "ans": "Christmas Lights",
+          "pnt": 15
+        },
+        {
+          "ans": "Regalo",
+          "pnt": 10
+        },
+        {
+          "ans": "Belen",
+          "pnt": 6
+        },
+        {
+          "ans": "Medyas",
+          "pnt": 4
+        },
+        {
+          "ans": "Santa Claus",
+          "pnt": 3
+        }
+      ],
+      "multiply": 1,
+      "question": "Ano ang makikita mo sa bahay tuwing Pasko?"
+    },
+    {
+      "answers": [
+        {
+          "ans": "Nagpapaputok",
+          "pnt": 27
+        },
+        {
+          "ans": "Tumatalon",
+          "pnt": 21
+        },
+        {
+          "ans": "Kumakain",
+          "pnt": 16
+        },
+        {
+          "ans": "Nagtotorotot",
+          "pnt": 13
+        },
+        {
+          "ans": "Bumabati",
+          "pnt": 9
+        },
+        {
+          "ans": "Nagdadasal",
+          "pnt": 6
+        },
+        {
+          "ans": "Yumayakap",
+          "pnt": 4
+        }
+      ],
+      "multiply": 1,
+      "question": "Ano ang ginagawa ng mga Pinoy pagsapit ng 12 midnight sa Bagong Taon?"
+    },
+    {
+      "answers": [
+        {
+          "ans": "Next year na lang",
+          "pnt": 30
+        },
+        {
+          "ans": "Wala pang bonus",
+          "pnt": 22
+        },
+        {
+          "ans": "Walang barya",
+          "pnt": 17
+        },
+        {
+          "ans": "Naiwan ang regalo",
+          "pnt": 13
+        },
+        {
+          "ans": "Malaki ka na",
+          "pnt": 9
+        }
+      ],
+      "multiply": 1,
+      "question": "Ano ang palusot ni Ninong kapag wala pang aguinaldo?"
+    },
+    {
+      "answers": [
+        {
+          "ans": "Mug",
+          "pnt": 32
+        },
+        {
+          "ans": "Picture Frame",
+          "pnt": 20
+        },
+        {
+          "ans": "Tuwalya",
+          "pnt": 17
+        },
+        {
+          "ans": "Damit",
+          "pnt": 12
+        },
+        {
+          "ans": "Panyo",
+          "pnt": 9
+        },
+        {
+          "ans": "Kandila",
+          "pnt": 5
+        }
+      ],
+      "multiply": 2,
+      "question": "Name a gift na laging lumalabas sa exchange gift."
+    },
+    {
+      "answers": [
+        {
+          "ans": "Ubas",
+          "pnt": 28
+        },
+        {
+          "ans": "Orange",
+          "pnt": 22
+        },
+        {
+          "ans": "Pakwan",
+          "pnt": 14
+        },
+        {
+          "ans": "Melon",
+          "pnt": 12
+        },
+        {
+          "ans": "Barya",
+          "pnt": 10
+        },
+        {
+          "ans": "Apple",
+          "pnt": 8
+        }
+      ],
+      "multiply": 2,
+      "question": "Name something round na nasa mesa tuwing Bagong Taon."
+    },
+    {
+      "answers": [
+        {
+          "ans": "Laruan",
+          "pnt": 44
+        },
+        {
+          "ans": "Candy",
+          "pnt": 20
+        },
+        {
+          "ans": "Game Credits",
+          "pnt": 13
+        },
+        {
+          "ans": "Sapatos",
+          "pnt": 11
+        },
+        {
+          "ans": "Damit",
+          "pnt": 7
+        }
+      ],
+      "multiply": 2,
+      "question": "Ano ang binibili ng mga bata gamit ang aguinaldo?"
+    }
+  ],
+  "final_round": [
+    {
+      "answers": [
+        [
+          "September",
+          62
+        ],
+        [
+          "December",
+          14
+        ],
+        [
+          "November",
+          11
+        ],
+        [
+          "October",
+          8
+        ],
+        [
+          "August",
+          3
+        ]
+      ],
+      "question": "Anong buwan nagsisimula ang Christmas songs?"
+    },
+    {
+      "answers": [
+        [
+          "Bibingka",
+          41
+        ],
+        [
+          "Puto Bumbong",
+          38
+        ],
+        [
+          "Salabat",
+          8
+        ],
+        [
+          "Tsokolate",
+          6
+        ],
+        [
+          "Suman",
+          3
+        ]
+      ],
+      "question": "Ano ang binibili sa labas ng simbahan pagkatapos ng Simbang Gabi?"
+    },
+    {
+      "answers": [
+        [
+          "5",
+          28
+        ],
+        [
+          "3",
+          20
+        ],
+        [
+          "10",
+          15
+        ],
+        [
+          "7",
+          13
+        ],
+        [
+          "12",
+          10
+        ],
+        [
+          "4",
+          7
+        ]
+      ],
+      "question": "Ilang putahe ang dapat sa Noche Buena?"
+    },
+    {
+      "answers": [
+        [
+          "Bumbilya",
+          30
+        ],
+        [
+          "Flashlight",
+          20
+        ],
+        [
+          "Parol",
+          15
+        ],
+        [
+          "Cellphone",
+          12
+        ],
+        [
+          "Kandila",
+          10
+        ],
+        [
+          "Bituin",
+          6
+        ]
+      ],
+      "question": "Name something na umiilaw."
+    },
+    {
+      "answers": [
+        [
+          "Series",
+          30
+        ],
+        [
+          "Games",
+          22
+        ],
+        [
+          "Homework",
+          18
+        ],
+        [
+          "Trabaho",
+          13
+        ],
+        [
+          "Party",
+          8
+        ]
+      ],
+      "question": "Bakit ka nagpupuyat?"
+    }
+  ],
+  "final_round_timers": [
+    20,
+    25
+  ]
+}

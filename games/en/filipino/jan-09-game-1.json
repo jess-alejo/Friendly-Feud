@@ -1,0 +1,323 @@
+{
+  "rounds": [
+    {
+      "answers": [
+        {
+          "ans": "Lechon",
+          "pnt": 28
+        },
+        {
+          "ans": "Pancit",
+          "pnt": 24
+        },
+        {
+          "ans": "Spaghetti",
+          "pnt": 16
+        },
+        {
+          "ans": "Lumpiang Shanghai",
+          "pnt": 12
+        },
+        {
+          "ans": "Menudo",
+          "pnt": 7
+        },
+        {
+          "ans": "Fried Chicken",
+          "pnt": 5
+        },
+        {
+          "ans": "Leche Flan",
+          "pnt": 4
+        },
+        {
+          "ans": "Cake",
+          "pnt": 2
+        }
+      ],
+      "multiply": 1,
+      "question": "Magbigay ng pagkain na laging nasa handaan."
+    },
+    {
+      "answers": [
+        {
+          "ans": "May jowa ka na ba?",
+          "pnt": 35
+        },
+        {
+          "ans": "Kailan ang kasal?",
+          "pnt": 24
+        },
+        {
+          "ans": "Kumain ka na?",
+          "pnt": 14
+        },
+        {
+          "ans": "Anong course mo?",
+          "pnt": 11
+        },
+        {
+          "ans": "Saan ang work mo?",
+          "pnt": 8
+        },
+        {
+          "ans": "Ilang taon ka na?",
+          "pnt": 5
+        }
+      ],
+      "multiply": 1,
+      "question": "Ano ang laging tanong ng mga tita sa reunion?"
+    },
+    {
+      "answers": [
+        {
+          "ans": "Barya",
+          "pnt": 27
+        },
+        {
+          "ans": "Driver",
+          "pnt": 22
+        },
+        {
+          "ans": "Pasahero",
+          "pnt": 18
+        },
+        {
+          "ans": "Signboard",
+          "pnt": 12
+        },
+        {
+          "ans": "Rosaryo",
+          "pnt": 9
+        },
+        {
+          "ans": "Busina",
+          "pnt": 6
+        }
+      ],
+      "multiply": 1,
+      "question": "Name something you always see in a jeepney."
+    },
+    {
+      "answers": [
+        {
+          "ans": "Check ng phone",
+          "pnt": 38
+        },
+        {
+          "ans": "Dasal",
+          "pnt": 20
+        },
+        {
+          "ans": "Hilamos",
+          "pnt": 17
+        },
+        {
+          "ans": "Unat",
+          "pnt": 11
+        },
+        {
+          "ans": "Kape",
+          "pnt": 9
+        }
+      ],
+      "multiply": 2,
+      "question": "Ano ang una mong ginagawa pagkagising?"
+    },
+    {
+      "answers": [
+        {
+          "ans": "Traffic",
+          "pnt": 42
+        },
+        {
+          "ans": "Ang tagal magbihis",
+          "pnt": 22
+        },
+        {
+          "ans": "Nakatulog",
+          "pnt": 15
+        },
+        {
+          "ans": "Naligaw",
+          "pnt": 9
+        },
+        {
+          "ans": "Umuulan",
+          "pnt": 7
+        }
+      ],
+      "multiply": 2,
+      "question": "Bakit late ang isang pamilya sa party?"
+    },
+    {
+      "answers": [
+        {
+          "ans": "Ilalim ng kama",
+          "pnt": 32
+        },
+        {
+          "ans": "Likod ng pinto",
+          "pnt": 25
+        },
+        {
+          "ans": "Cabinet",
+          "pnt": 20
+        },
+        {
+          "ans": "Likod ng puno",
+          "pnt": 12
+        },
+        {
+          "ans": "Likod ng kurtina",
+          "pnt": 8
+        }
+      ],
+      "multiply": 2,
+      "question": "Saan nagtatago ang mga bata kapag naglalaro ng taguan?"
+    }
+  ],
+  "final_round": [
+    {
+      "answers": [
+        [
+          "Itlog",
+          24
+        ],
+        [
+          "Sinangag",
+          21
+        ],
+        [
+          "Longganisa",
+          17
+        ],
+        [
+          "Pandesal",
+          15
+        ],
+        [
+          "Tuyo",
+          12
+        ],
+        [
+          "Champorado",
+          6
+        ]
+      ],
+      "question": "Magbigay ng pagkaing Pinoy sa almusal."
+    },
+    {
+      "answers": [
+        [
+          "7 PM",
+          38
+        ],
+        [
+          "8 PM",
+          26
+        ],
+        [
+          "6:30 PM",
+          15
+        ],
+        [
+          "6 PM",
+          12
+        ],
+        [
+          "9 PM",
+          6
+        ]
+      ],
+      "question": "Kung 6 PM ang nakasulat sa invite, anong oras talaga nagsisimula ang party?"
+    },
+    {
+      "answers": [
+        [
+          "Saging",
+          27
+        ],
+        [
+          "Araw",
+          24
+        ],
+        [
+          "Mangga",
+          18
+        ],
+        [
+          "Sisiw",
+          10
+        ],
+        [
+          "Lemon",
+          8
+        ],
+        [
+          "Mais",
+          7
+        ]
+      ],
+      "question": "Name something yellow."
+    },
+    {
+      "answers": [
+        [
+          "Library",
+          40
+        ],
+        [
+          "Simbahan",
+          32
+        ],
+        [
+          "Ospital",
+          11
+        ],
+        [
+          "Classroom",
+          9
+        ],
+        [
+          "Sinehan",
+          6
+        ]
+      ],
+      "question": "Saan ka dapat tahimik?"
+    },
+    {
+      "answers": [
+        [
+          "10",
+          23
+        ],
+        [
+          "5",
+          20
+        ],
+        [
+          "7",
+          19
+        ],
+        [
+          "8",
+          14
+        ],
+        [
+          "1",
+          12
+        ],
+        [
+          "3",
+          6
+        ]
+      ],
+      "question": "From 1 to 10, gaano ka kagaling kumanta?"
+    }
+  ],
+  "final_round_timers": [
+    20,
+    25
+  ]
+}

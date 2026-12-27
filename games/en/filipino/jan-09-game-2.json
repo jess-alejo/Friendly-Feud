@@ -1,0 +1,331 @@
+{
+  "rounds": [
+    {
+      "answers": [
+        {
+          "ans": "Chocolates",
+          "pnt": 32
+        },
+        {
+          "ans": "Sabon",
+          "pnt": 15
+        },
+        {
+          "ans": "Sapatos",
+          "pnt": 13
+        },
+        {
+          "ans": "Damit",
+          "pnt": 12
+        },
+        {
+          "ans": "Lotion",
+          "pnt": 9
+        },
+        {
+          "ans": "De lata",
+          "pnt": 8
+        },
+        {
+          "ans": "Kape",
+          "pnt": 5
+        },
+        {
+          "ans": "Tuwalya",
+          "pnt": 3
+        }
+      ],
+      "multiply": 1,
+      "question": "Ano ang laman ng balikbayan box?"
+    },
+    {
+      "answers": [
+        {
+          "ans": "Tilaok ng manok",
+          "pnt": 30
+        },
+        {
+          "ans": "Tahol ng aso",
+          "pnt": 21
+        },
+        {
+          "ans": "Radyo",
+          "pnt": 15
+        },
+        {
+          "ans": "Videoke",
+          "pnt": 13
+        },
+        {
+          "ans": "Nagwawalis",
+          "pnt": 8
+        },
+        {
+          "ans": "Motor",
+          "pnt": 6
+        },
+        {
+          "ans": "Iyak ng baby",
+          "pnt": 5
+        }
+      ],
+      "multiply": 1,
+      "question": "Ano ang maririnig mo sa kapitbahay tuwing umaga?"
+    },
+    {
+      "answers": [
+        {
+          "ans": "Tuwalya",
+          "pnt": 29
+        },
+        {
+          "ans": "Sunblock",
+          "pnt": 22
+        },
+        {
+          "ans": "Extra na damit",
+          "pnt": 16
+        },
+        {
+          "ans": "Tsinelas",
+          "pnt": 12
+        },
+        {
+          "ans": "Shampoo",
+          "pnt": 9
+        },
+        {
+          "ans": "Goggles",
+          "pnt": 7
+        }
+      ],
+      "multiply": 1,
+      "question": "Ano ang laging naiiwan sa bahay kapag may swimming?"
+    },
+    {
+      "answers": [
+        {
+          "ans": "Doctor",
+          "pnt": 31
+        },
+        {
+          "ans": "Teacher",
+          "pnt": 22
+        },
+        {
+          "ans": "Pilot",
+          "pnt": 16
+        },
+        {
+          "ans": "Pulis",
+          "pnt": 11
+        },
+        {
+          "ans": "Engineer",
+          "pnt": 9
+        },
+        {
+          "ans": "Artista",
+          "pnt": 8
+        }
+      ],
+      "multiply": 2,
+      "question": "Name a dream job ng mga bata."
+    },
+    {
+      "answers": [
+        {
+          "ans": "Natutulog",
+          "pnt": 40
+        },
+        {
+          "ans": "Kumakain",
+          "pnt": 23
+        },
+        {
+          "ans": "Nagkakape",
+          "pnt": 14
+        },
+        {
+          "ans": "Nagse-cellphone",
+          "pnt": 12
+        },
+        {
+          "ans": "Lipat ng channel",
+          "pnt": 8
+        }
+      ],
+      "multiply": 2,
+      "question": "Ano ang ginagawa ni Tatay habang bukas ang TV?"
+    },
+    {
+      "answers": [
+        {
+          "ans": "Kape",
+          "pnt": 36
+        },
+        {
+          "ans": "Sabaw",
+          "pnt": 22
+        },
+        {
+          "ans": "Tubig",
+          "pnt": 17
+        },
+        {
+          "ans": "Pandesal",
+          "pnt": 12
+        },
+        {
+          "ans": "Panahon",
+          "pnt": 8
+        }
+      ],
+      "multiply": 2,
+      "question": "Fill in the blank: Mainit na ____."
+    }
+  ],
+  "final_round": [
+    {
+      "answers": [
+        [
+          "Mangga",
+          42
+        ],
+        [
+          "Avocado",
+          27
+        ],
+        [
+          "Santol",
+          12
+        ],
+        [
+          "Lychee",
+          7
+        ],
+        [
+          "Peach",
+          5
+        ]
+      ],
+      "question": "Magbigay ng prutas na may malaking buto."
+    },
+    {
+      "answers": [
+        [
+          "4",
+          22
+        ],
+        [
+          "3",
+          20
+        ],
+        [
+          "8",
+          17
+        ],
+        [
+          "5",
+          14
+        ],
+        [
+          "10",
+          11
+        ],
+        [
+          "6",
+          8
+        ]
+      ],
+      "question": "Ilang oras ang biyahe papunta sa probinsya?"
+    },
+    {
+      "answers": [
+        [
+          "Susi",
+          30
+        ],
+        [
+          "Remote",
+          26
+        ],
+        [
+          "Ballpen",
+          14
+        ],
+        [
+          "Suklay",
+          11
+        ],
+        [
+          "Tsinelas",
+          8
+        ],
+        [
+          "Gunting",
+          6
+        ]
+      ],
+      "question": "Name something na laging nawawala sa bahay."
+    },
+    {
+      "answers": [
+        [
+          "Math",
+          52
+        ],
+        [
+          "Science",
+          17
+        ],
+        [
+          "English",
+          12
+        ],
+        [
+          "Filipino",
+          8
+        ],
+        [
+          "History",
+          6
+        ]
+      ],
+      "question": "Name the hardest subject in school."
+    },
+    {
+      "answers": [
+        [
+          "Kalabaw",
+          36
+        ],
+        [
+          "Manok",
+          22
+        ],
+        [
+          "Baka",
+          14
+        ],
+        [
+          "Kambing",
+          11
+        ],
+        [
+          "Baboy",
+          10
+        ],
+        [
+          "Pato",
+          3
+        ]
+      ],
+      "question": "Magbigay ng hayop na makikita sa bukid."
+    }
+  ],
+  "final_round_timers": [
+    20,
+    25
+  ]
+}

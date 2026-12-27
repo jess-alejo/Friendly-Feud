@@ -1,0 +1,315 @@
+{
+  "rounds": [
+    {
+      "answers": [
+        {
+          "ans": "Pamilya",
+          "pnt": 45
+        },
+        {
+          "ans": "Pagkain",
+          "pnt": 21
+        },
+        {
+          "ans": "Barkada",
+          "pnt": 11
+        },
+        {
+          "ans": "Pasko",
+          "pnt": 8
+        },
+        {
+          "ans": "Beach",
+          "pnt": 6
+        },
+        {
+          "ans": "Videoke",
+          "pnt": 4
+        }
+      ],
+      "multiply": 1,
+      "question": "Ano ang pinaka-nami-miss ng OFW sa Pilipinas?"
+    },
+    {
+      "answers": [
+        {
+          "ans": "Nakalimutan",
+          "pnt": 34
+        },
+        {
+          "ans": "Nakatulog",
+          "pnt": 20
+        },
+        {
+          "ans": "Naglaro",
+          "pnt": 15
+        },
+        {
+          "ans": "Walang internet",
+          "pnt": 11
+        },
+        {
+          "ans": "Ang hirap",
+          "pnt": 9
+        },
+        {
+          "ans": "Nagkasakit",
+          "pnt": 7
+        }
+      ],
+      "multiply": 1,
+      "question": "Bakit walang homework ang estudyante?"
+    },
+    {
+      "answers": [
+        {
+          "ans": "Handa",
+          "pnt": 29
+        },
+        {
+          "ans": "Parada",
+          "pnt": 20
+        },
+        {
+          "ans": "Perya",
+          "pnt": 15
+        },
+        {
+          "ans": "Sayawan",
+          "pnt": 12
+        },
+        {
+          "ans": "Banda",
+          "pnt": 9
+        },
+        {
+          "ans": "Singing Contest",
+          "pnt": 7
+        },
+        {
+          "ans": "Fireworks",
+          "pnt": 4
+        }
+      ],
+      "multiply": 1,
+      "question": "Ano ang inaabangan ng mga tao sa fiesta?"
+    },
+    {
+      "answers": [
+        {
+          "ans": "Cellphone",
+          "pnt": 43
+        },
+        {
+          "ans": "Internet",
+          "pnt": 21
+        },
+        {
+          "ans": "TV",
+          "pnt": 14
+        },
+        {
+          "ans": "Kuryente",
+          "pnt": 10
+        },
+        {
+          "ans": "Aircon",
+          "pnt": 6
+        }
+      ],
+      "multiply": 2,
+      "question": "Fill in the blank: Sabi ni Lolo, \"Noong panahon namin, wala pang ____.\""
+    },
+    {
+      "answers": [
+        {
+          "ans": "Kandila",
+          "pnt": 29
+        },
+        {
+          "ans": "Torotot",
+          "pnt": 21
+        },
+        {
+          "ans": "Lobo",
+          "pnt": 19
+        },
+        {
+          "ans": "Mainit na sabaw",
+          "pnt": 14
+        },
+        {
+          "ans": "Bubbles",
+          "pnt": 8
+        }
+      ],
+      "multiply": 2,
+      "question": "Name something na hinihipan."
+    },
+    {
+      "answers": [
+        {
+          "ans": "Dilim",
+          "pnt": 27
+        },
+        {
+          "ans": "Multo",
+          "pnt": 26
+        },
+        {
+          "ans": "Ipis",
+          "pnt": 17
+        },
+        {
+          "ans": "Injection",
+          "pnt": 13
+        },
+        {
+          "ans": "Clown",
+          "pnt": 7
+        },
+        {
+          "ans": "Kulog",
+          "pnt": 5
+        }
+      ],
+      "multiply": 2,
+      "question": "Ano ang kinatatakutan ng mga bata?"
+    }
+  ],
+  "final_round": [
+    {
+      "answers": [
+        [
+          "Passport",
+          52
+        ],
+        [
+          "Ticket",
+          22
+        ],
+        [
+          "Maleta",
+          12
+        ],
+        [
+          "ID",
+          6
+        ],
+        [
+          "Pera",
+          4
+        ]
+      ],
+      "question": "Name something you need sa airport."
+    },
+    {
+      "answers": [
+        [
+          "Baguio",
+          58
+        ],
+        [
+          "Tagaytay",
+          23
+        ],
+        [
+          "Sagada",
+          8
+        ],
+        [
+          "Bukidnon",
+          5
+        ],
+        [
+          "Batanes",
+          3
+        ]
+      ],
+      "question": "Magbigay ng malamig na lugar sa Pilipinas."
+    },
+    {
+      "answers": [
+        [
+          "Sako ng bigas",
+          23
+        ],
+        [
+          "Ref",
+          21
+        ],
+        [
+          "Bato",
+          17
+        ],
+        [
+          "Kotse",
+          14
+        ],
+        [
+          "Elepante",
+          11
+        ],
+        [
+          "Aparador",
+          6
+        ]
+      ],
+      "question": "Name something heavy."
+    },
+    {
+      "answers": [
+        [
+          "Regalo",
+          40
+        ],
+        [
+          "Lumpia",
+          23
+        ],
+        [
+          "Suman",
+          12
+        ],
+        [
+          "Libro",
+          9
+        ],
+        [
+          "Sandwich",
+          6
+        ]
+      ],
+      "question": "Ano ang binabalot?"
+    },
+    {
+      "answers": [
+        [
+          "Ingat!",
+          47
+        ],
+        [
+          "Bye!",
+          24
+        ],
+        [
+          "God bless",
+          12
+        ],
+        [
+          "Text ka ha",
+          9
+        ],
+        [
+          "Balik ka",
+          5
+        ]
+      ],
+      "question": "Ano ang sinasabi mo sa taong paalis?"
+    }
+  ],
+  "final_round_timers": [
+    20,
+    25
+  ]
+}

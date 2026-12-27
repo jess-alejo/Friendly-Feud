@@ -1,0 +1,235 @@
+{
+  "rounds": [
+    {
+      "answers": [
+        {
+          "ans": "Picture Frames",
+          "pnt": 24
+        },
+        {
+          "ans": "Sofa",
+          "pnt": 19
+        },
+        {
+          "ans": "TV",
+          "pnt": 17
+        },
+        {
+          "ans": "Altar",
+          "pnt": 13
+        },
+        {
+          "ans": "Electric Fan",
+          "pnt": 10
+        },
+        {
+          "ans": "Plastic na bulaklak",
+          "pnt": 8
+        },
+        {
+          "ans": "Rocking Chair",
+          "pnt": 5
+        }
+      ],
+      "multiply": 1,
+      "question": "Ano ang makikita mo sa sala ni Lola?"
+    },
+    {
+      "answers": [
+        {
+          "ans": "Hugas ng plato",
+          "pnt": 35
+        },
+        {
+          "ans": "Walis",
+          "pnt": 17
+        },
+        {
+          "ans": "Laba",
+          "pnt": 14
+        },
+        {
+          "ans": "Linis ng CR",
+          "pnt": 13
+        },
+        {
+          "ans": "Ligpit ng kama",
+          "pnt": 10
+        },
+        {
+          "ans": "Tupi ng damit",
+          "pnt": 7
+        }
+      ],
+      "multiply": 1,
+      "question": "Name a household chore na ayaw ng mga bata."
+    },
+    {
+      "answers": [
+        {
+          "ans": "Naghihintay",
+          "pnt": 25
+        },
+        {
+          "ans": "Yumayakap",
+          "pnt": 23
+        },
+        {
+          "ans": "Umiiyak",
+          "pnt": 19
+        },
+        {
+          "ans": "Nagpi-picture",
+          "pnt": 13
+        },
+        {
+          "ans": "Hawak ng karatula",
+          "pnt": 9
+        },
+        {
+          "ans": "Kumakaway",
+          "pnt": 6
+        }
+      ],
+      "multiply": 1,
+      "question": "Ano ang ginagawa ng pamilya kapag may sinusundo sa airport?"
+    },
+    {
+      "answers": [
+        {
+          "ans": "Laging late",
+          "pnt": 29
+        },
+        {
+          "ans": "Kuripot",
+          "pnt": 22
+        },
+        {
+          "ans": "Joker",
+          "pnt": 20
+        },
+        {
+          "ans": "Madaldal",
+          "pnt": 14
+        },
+        {
+          "ans": "Laging gutom",
+          "pnt": 9
+        }
+      ],
+      "multiply": 2,
+      "question": "Name a type of friend na nasa bawat barkada."
+    },
+    {
+      "answers": [
+        {
+          "ans": "Nagpapaypay",
+          "pnt": 28
+        },
+        {
+          "ans": "Nagsisindi ng kandila",
+          "pnt": 26
+        },
+        {
+          "ans": "Lumalabas ng bahay",
+          "pnt": 17
+        },
+        {
+          "ans": "Natutulog",
+          "pnt": 14
+        },
+        {
+          "ans": "Nagkukuwentuhan",
+          "pnt": 10
+        }
+      ],
+      "multiply": 2,
+      "question": "Ano ang ginagawa mo kapag brownout?"
+    },
+    {
+      "answers": [
+        {
+          "ans": "Glue",
+          "pnt": 28
+        },
+        {
+          "ans": "Biko",
+          "pnt": 19
+        },
+        {
+          "ans": "Candy",
+          "pnt": 17
+        },
+        {
+          "ans": "Pawis",
+          "pnt": 13
+        },
+        {
+          "ans": "Honey",
+          "pnt": 10
+        },
+        {
+          "ans": "Tape",
+          "pnt": 8
+        }
+      ],
+      "multiply": 2,
+      "question": "Name something na malagkit."
+    }
+  ],
+  "final_round": [
+    {
+      "answers": [
+        ["Tubig", 33],
+        ["Itlog", 20],
+        ["Ulam", 16],
+        ["Gulay", 12],
+        ["Yelo", 7],
+        ["Ketchup", 5]
+      ],
+      "question": "Name something na nasa loob ng ref."
+    },
+    {
+      "answers": [
+        ["Toyo", 26],
+        ["Suka", 24],
+        ["Patis", 15],
+        ["Ketchup", 13],
+        ["Bagoong", 11],
+        ["Sarsa ng lechon", 7]
+      ],
+      "question": "Magbigay ng sawsawan."
+    },
+    {
+      "answers": [
+        ["10", 31],
+        ["15", 26],
+        ["5", 17],
+        ["30", 14],
+        ["20", 8]
+      ],
+      "question": "Ilang minuto ka maligo?"
+    },
+    {
+      "answers": [
+        ["Ibon", 48],
+        ["Eroplano", 19],
+        ["Paru-paro", 13],
+        ["Anghel", 8],
+        ["Lamok", 6]
+      ],
+      "question": "Name something na lumilipad."
+    },
+    {
+      "answers": [
+        ["Sabado", 36],
+        ["Biyernes", 29],
+        ["Linggo", 26],
+        ["Lunes", 3],
+        ["Miyerkules", 2]
+      ],
+      "question": "Ano ang pinakamasayang araw ng linggo?"
+    }
+  ],
+  "final_round_timers": [20, 25]
+}

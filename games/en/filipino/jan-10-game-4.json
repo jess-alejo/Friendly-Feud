@@ -1,0 +1,243 @@
+{
+  "rounds": [
+    {
+      "answers": [
+        {
+          "ans": "Trip to Jerusalem",
+          "pnt": 28
+        },
+        {
+          "ans": "Pabitin",
+          "pnt": 21
+        },
+        {
+          "ans": "Hampas-Palayok",
+          "pnt": 17
+        },
+        {
+          "ans": "Calamansi Relay",
+          "pnt": 12
+        },
+        {
+          "ans": "Stop Dance",
+          "pnt": 9
+        },
+        {
+          "ans": "Newspaper Dance",
+          "pnt": 8
+        }
+      ],
+      "multiply": 1,
+      "question": "Magbigay ng laro sa children's party."
+    },
+    {
+      "answers": [
+        {
+          "ans": "Leche Flan",
+          "pnt": 20
+        },
+        {
+          "ans": "Ube",
+          "pnt": 19
+        },
+        {
+          "ans": "Yelo",
+          "pnt": 16
+        },
+        {
+          "ans": "Saging",
+          "pnt": 12
+        },
+        {
+          "ans": "Gulaman",
+          "pnt": 11
+        },
+        {
+          "ans": "Beans",
+          "pnt": 9
+        },
+        {
+          "ans": "Nata de Coco",
+          "pnt": 7
+        },
+        {
+          "ans": "Gatas",
+          "pnt": 5
+        }
+      ],
+      "multiply": 1,
+      "question": "Ano ang laman ng halo-halo?"
+    },
+    {
+      "answers": [
+        {
+          "ans": "Fishball",
+          "pnt": 27
+        },
+        {
+          "ans": "Kwek-kwek",
+          "pnt": 19
+        },
+        {
+          "ans": "Isaw",
+          "pnt": 17
+        },
+        {
+          "ans": "Taho",
+          "pnt": 11
+        },
+        {
+          "ans": "Banana Cue",
+          "pnt": 10
+        },
+        {
+          "ans": "Balut",
+          "pnt": 8
+        },
+        {
+          "ans": "Mais",
+          "pnt": 5
+        }
+      ],
+      "multiply": 1,
+      "question": "Name a favorite Pinoy street food."
+    },
+    {
+      "answers": [
+        {
+          "ans": "Sasabihing masarap",
+          "pnt": 34
+        },
+        {
+          "ans": "Iinom ng tubig",
+          "pnt": 22
+        },
+        {
+          "ans": "Kaunti lang ang kain",
+          "pnt": 17
+        },
+        {
+          "ans": "Lalagyan ng toyo",
+          "pnt": 13
+        },
+        {
+          "ans": "Sasabihing busog na",
+          "pnt": 10
+        }
+      ],
+      "multiply": 2,
+      "question": "Ano ang ginagawa mo kapag hindi masarap ang luto ng kaibigan mo?"
+    },
+    {
+      "answers": [
+        {
+          "ans": "Kakanin",
+          "pnt": 24
+        },
+        {
+          "ans": "Mangga",
+          "pnt": 20
+        },
+        {
+          "ans": "Daing",
+          "pnt": 17
+        },
+        {
+          "ans": "Pastillas",
+          "pnt": 14
+        },
+        {
+          "ans": "Bigas",
+          "pnt": 11
+        },
+        {
+          "ans": "Itlog na maalat",
+          "pnt": 7
+        }
+      ],
+      "multiply": 2,
+      "question": "Magbigay ng pasalubong galing sa probinsya."
+    },
+    {
+      "answers": [
+        {
+          "ans": "Birthday",
+          "pnt": 39
+        },
+        {
+          "ans": "Graduation",
+          "pnt": 19
+        },
+        {
+          "ans": "Kasal",
+          "pnt": 15
+        },
+        {
+          "ans": "Binyag",
+          "pnt": 12
+        },
+        {
+          "ans": "Anniversary",
+          "pnt": 9
+        }
+      ],
+      "multiply": 2,
+      "question": "Ano ang dahilan ng handaan sa bahay?"
+    }
+  ],
+  "final_round": [
+    {
+      "answers": [
+        ["Chocolate", 29],
+        ["Ube", 24],
+        ["Cheese", 17],
+        ["Vanilla", 13],
+        ["Mango", 9],
+        ["Strawberry", 5]
+      ],
+      "question": "Name a flavor ng ice cream."
+    },
+    {
+      "answers": [
+        ["3", 27],
+        ["5", 22],
+        ["2", 18],
+        ["1", 14],
+        ["10", 11]
+      ],
+      "question": "Ilang kanta ang kinakanta mo kapag hawak mo na ang mic sa videoke?"
+    },
+    {
+      "answers": [
+        ["Asin", 29],
+        ["Tuyo", 22],
+        ["Toyo", 14],
+        ["Dagat", 12],
+        ["Bagoong", 9],
+        ["Chichirya", 7]
+      ],
+      "question": "Name something na maalat."
+    },
+    {
+      "answers": [
+        ["Ampalaya", 55],
+        ["Okra", 16],
+        ["Talong", 10],
+        ["Kalabasa", 7],
+        ["Sitaw", 5]
+      ],
+      "question": "Magbigay ng gulay na ayaw ng mga bata."
+    },
+    {
+      "answers": [
+        ["Fast Food", 24],
+        ["Sakayan", 20],
+        ["CR", 18],
+        ["Grocery", 15],
+        ["Bangko", 11]
+      ],
+      "question": "Saan laging may mahabang pila?"
+    }
+  ],
+  "final_round_timers": [20, 25]
+}
